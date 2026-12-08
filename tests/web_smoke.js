@@ -29,7 +29,7 @@ app.whenReady().then(async () => {
       const seen = () => { pages++; ok(["H1", "INPUT"].includes(document.activeElement.tagName), "focus " + document.title);
         ok(document.documentElement.scrollWidth <= innerWidth + 1, "too wide: " + document.title);
         for (const i of document.querySelectorAll("input")) ok(i.closest("label"), "no label"); looks(); };
-      const answer = right => { const q = CONTENT.subjects.flatMap(s => s.quizzes.flatMap(z => z.qs)).find(q => document.querySelector("legend").textContent.endsWith(". " + q.q));
+      const answer = right => { const q = CONTENT.subjects.flatMap(s => [...s.quizzes, ...s.passages].flatMap(z => z.qs)).find(q => document.querySelector("legend").textContent.endsWith(". " + q.q));
         const r = [...document.querySelectorAll("fieldset label")].findIndex(l => l.textContent.slice(3) === q.c[q.a]);
         box(right ? r : (r + 1) % 4).click(); go("Submit answer"); };
       const nextQ = () => { const b = find("Next question") || find("See my results"); ok(document.activeElement === b, "focus next"); b.click(); };
@@ -59,8 +59,10 @@ app.whenReady().then(async () => {
       for (const s of CONTENT.subjects) { go(s.name); seen();
         for (let n = 1; n <= 5; n++) { quizButton(n).click(); seen(); doQuiz(); seen(); go("Back"); }
         go("Challenge quiz"); doQuiz(); go("Back");
-        go("Study sheets"); seen(); while (find("Next")) { go("Next"); seen(); } go("Back"); go("Back"); }
-      go("My progress"); seen(); ok(document.querySelectorAll("li").length === 60, "progress lines"); go("Back");
+        go("Study sheets"); seen(); while (find("Next")) { go("Next"); seen(); } go("Back");
+        for (const [n, p] of s.passages.entries()) { go("Passage " + (n + 1) + ": " + p.title); seen(); go("Answer the questions"); seen(); ok(document.querySelector("details").textContent.includes(p.text.slice(0, 50)), "passage"); document.querySelector("summary").click(); await tick(20); looks(); doQuiz(); go("Back"); }
+        go("Back"); }
+      go("My progress"); seen(); ok(document.querySelectorAll("li").length === 80, "progress lines"); go("Back");
       go("Settings"); seen(); for (const z of ["large", "xlarge"]) { document.querySelector("input[name=size][value=" + z + "]").click(); seen0(); }
       function seen0() { looks(); ok(document.documentElement.scrollWidth <= innerWidth + 1, "wide"); }
       for (const t of ["dark", "light", "", "yellow"]) { document.querySelector("input[name=theme][value='" + t + "']").click(); looks(); } go("Back"); seen();

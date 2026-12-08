@@ -1,6 +1,6 @@
 # Sona Education 2
 
-Ten college level learning apps in one, with **500 quiz questions**, for **blind and sighted students**.
+Ten college level learning apps in one, with **580 questions**, for **blind and sighted students**.
 Built with Python and **GTK 3**, packaged for **NixOS**. Free software under the
 **GNU GPL v3 or later**.
 
@@ -12,6 +12,7 @@ Technology, Home Economics, and Physicians. Each one has:
 
 * five quizzes of ten questions, with an explanation after every answer
 * a challenge quiz of ten surprise questions
+* two reading passages, each with four questions
 * study sheets to read or hear
 
 Law and Physicians are for learning only. They are not legal or medical advice.

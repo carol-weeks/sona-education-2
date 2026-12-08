@@ -104,10 +104,10 @@ function options(legend, name, items, value, fn) {
 }
 
 // ---- Quizzes and study sheets -------------------------------------------
-function quiz(subject, title, make, back) {
+function quiz(subject, title, make, back, passage) {
   const name = subject + ": " + title, saved = me.unfinished[name];
   let qs = saved ? saved.qs : make(), i = saved ? saved.index : 0, score = saved ? saved.score : 0, resumed = !!saved;
-  const again = () => { delete me.unfinished[name]; save(); quiz(subject, title, make, back); };
+  const again = () => { delete me.unfinished[name]; save(); quiz(subject, title, make, back, passage); };
   function show() {
     const q = qs[i]; let chosen = null, done = false;
     const f = options("Question " + (i + 1) + " of " + qs.length + ". " + q.q, "answer", q.c.map((c, n) => [n, L(n) + ". " + c]), null, n => { chosen = n; });
@@ -134,6 +134,8 @@ function quiz(subject, title, make, back) {
     });
     const kids = [f, check, result, next, button("Start over", again, "Begin this quiz again")];
     const note = resumed ? "Continuing where you left off. " : ""; resumed = false;
+    // The passage stays at hand below its heading, closed until wanted.
+    if (passage) kids.splice(1, 0, el("details", {}, el("summary", { textContent: "Read the passage again" }), ...passage.text.split("\n\n").map(para)));
     if (note) kids.unshift(para(note.trim()));
     page(title, back, kids, note + "Question " + (i + 1) + " of " + qs.length + ". " + q.q + " " + q.c.map((c, n) => L(n) + ": " + c + ".").join(" "), "Save and leave");
   }
@@ -143,6 +145,10 @@ function quiz(subject, title, make, back) {
     page(title + " finished", back, [para(t), button("Try again", again)], t);
   }
   show();
+}
+function passagePage(subject, p, back) {
+  page(p.title, back, [...p.text.split("\n\n").map(para), button("Read aloud", () => voice(p.title + ". " + p.text)), button("Stop reading", hush),
+    button("Answer the questions", () => quiz(subject, "Passage: " + p.title, () => p.qs.map(mix), back, p))]);
 }
 function sheets(list, back) {
   let i = 0;
@@ -219,8 +225,9 @@ function subject(s) {
   page(s.name, home, [para(s.desc),
     ...s.quizzes.map((z, n) => button("Quiz " + (n + 1) + ": " + z.title, () => quiz(s.name, z.title, () => sample(z.qs, z.qs.length), here), status(z.title))),
     button(CHALLENGE, () => quiz(s.name, CHALLENGE, () => sample(s.quizzes.flatMap(z => z.qs), 10), here), "Ten surprise questions. " + status(CHALLENGE)),
-    button("Study sheets", () => sheets(s.quizzes.map(z => z.sheet), here), "Questions with their answers")
-  ], "Choose a quiz.");
+    button("Study sheets", () => sheets(s.quizzes.map(z => z.sheet), here), "Questions with their answers"),
+    ...s.passages.map((p, n) => button("Passage " + (n + 1) + ": " + p.title, () => passagePage(s.name, p, here), "Read, then answer questions. " + status("Passage: " + p.title)))
+  ], "Choose a quiz or a reading passage.");
 }
 
 // ---- Progress and settings ----------------------------------------------
@@ -228,7 +235,7 @@ function progress() {
   const kids = [];
   for (const s of CONTENT.subjects) {
     const lines = [];
-    for (const t of [...s.quizzes.map(z => z.title), CHALLENGE]) {
+    for (const t of [...s.quizzes.map(z => z.title), CHALLENGE, ...s.passages.map(p => "Passage: " + p.title)]) {
       const b = me.quizzes[s.name + ": " + t], u = me.unfinished[s.name + ": " + t];
       if (b) lines.push(t + ": best score " + b.score + " out of " + b.total + ", " + b.percent + " percent.");
       if (u) lines.push(t + ": you are at question " + (u.index + 1) + " of " + u.qs.length + ".");

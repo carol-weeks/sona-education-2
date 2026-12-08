@@ -107,7 +107,7 @@ def run(application):
         assert win.stack.get_visible_child() is section, subject.name
         assert win.get_focus() is section.menu_box.get_children()[1]
         buttons = section.menu_box.get_children()[1:]
-        assert len(buttons) == 7
+        assert len(buttons) == 9
         for n in range(6):
             section.menu_box.get_children()[1 + n].clicked()
             view = section._activity
@@ -127,9 +127,24 @@ def run(application):
         section._activity.on_next()
         unlabelled(win)
         section.back()
+        for n in (7, 8):
+            section.menu_box.get_children()[1 + n].clicked()
+            pump()
+            unlabelled(win)
+            section.open_questions(subject.passages[n - 7])
+            view = section._activity
+            assert view.passage_view.get_mapped()
+            unlabelled(win)
+            while not view.result_label.get_visible():
+                answer(view)
+                view.on_next()
+            section.back()
+            pump()
+            assert win.get_focus() is section.menu_box.get_children()[1 + n]
+            assert "Best score 100" in win.get_focus().get_label()
         section.back()
         assert win.stack.get_visible_child_name() == "home"
-    assert len(Progress(UserStore().user_dir("Sam")).quizzes) == 60
+    assert len(Progress(UserStore().user_dir("Sam")).quizzes) == 80
     for size in (1, 1):
         win.change_text_size(size)
     for theme in ("dark", "light", "yellow"):

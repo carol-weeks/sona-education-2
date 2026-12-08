@@ -263,7 +263,8 @@ class ProgressSection(PageSection):
             done = sum(q.title in best for q in subject.quizzes)
             lines = ["%d of %d quizzes finished." % (
                 done, len(subject.quizzes))]
-            for title in [q.title for q in subject.quizzes] + [CHALLENGE]:
+            for title in [q.title for q in subject.quizzes] + [CHALLENGE] + [
+                    p.quiz_title for p in subject.passages]:
                 if title in best:
                     e = best[title]
                     lines.append("%s: best score %d out of %d, %d percent." % (

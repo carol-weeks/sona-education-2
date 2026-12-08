@@ -7,6 +7,8 @@ The first line of a file describes the app:
 Then each quiz is a title line and its questions:
   # Quiz title
   question | right answer | wrong | wrong | wrong | explanation
+After the quizzes come reading passages, each followed by its questions:
+  > Passage title | text, with \\n\\n between paragraphs
 No GTK here, so the phone and Windows versions can use it too.
 """
 
@@ -29,6 +31,13 @@ class Quiz:
             for n, q in enumerate(self.questions, 1)))
 
 
+class Passage(Quiz):
+    def __init__(self, title, text):
+        super().__init__(title)
+        self.text = text
+        self.quiz_title = "Passage: " + title
+
+
 class Subject:
     def __init__(self, key, name, label, description):
         self.key = key
@@ -36,6 +45,7 @@ class Subject:
         self.label = label
         self.description = description
         self.quizzes = []
+        self.passages = []
 
     @property
     def questions(self):
@@ -57,6 +67,11 @@ def load(folder=FOLDER):
                 if line[0] == "#":
                     subject.quizzes.append(Quiz(line[1:].strip()))
                     continue
+                if line[0] == ">":
+                    title, text = line[1:].split("|")
+                    subject.passages.append(Passage(
+                        title.strip(), text.strip().replace("\\n", "\n")))
+                    continue
                 parts = [p.strip() for p in line.lstrip("@").split("|")]
                 if len(parts) != (4 if line[0] == "@" else 6) \
                         or not all(parts):
@@ -65,7 +80,7 @@ def load(folder=FOLDER):
                     subject = Subject(*parts)
                     subjects.append(subject)
                 else:
-                    subject.quizzes[-1].questions.append(
+                    (subject.passages or subject.quizzes)[-1].questions.append(
                         Question(parts[0], parts[1:5], 0, parts[5]))
     return subjects
 

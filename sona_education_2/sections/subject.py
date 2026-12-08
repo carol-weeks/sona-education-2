@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026  Sona Education 2 contributors
-"""One app (psychology, law and so on): its quizzes and study sheets."""
+"""One app (psychology, law and so on): its quizzes, passages and study sheets."""
 
-from ..common import LessonView, QuizView, Section, sample_questions
+from gi.repository import GLib
+
+from ..common import LessonView, QuizView, Section, sample_questions, shuffled
 
 CHALLENGE = "Challenge quiz"
 
@@ -12,7 +14,7 @@ class SubjectSection(Section):
         self.subject = subject
         self.key = subject.key
         self.title = subject.name
-        self.intro = "%s. Choose a quiz." % subject.description.rstrip(".")
+        self.intro = "%s. Choose a quiz or a reading passage." % subject.description.rstrip(".")
         self._last = 0
         super().__init__(ctx)
 
@@ -42,6 +44,12 @@ class SubjectSection(Section):
         items.append(("Study s_heets",
                       lambda: self.open_study(last + 1),
                       "Read or hear the questions with their answers"))
+        for n, p in enumerate(self.subject.passages, 1):
+            items.append(("Passage %d: %s. %s." % (
+                n, p.title, self.status(p.quiz_title)),
+                lambda p=p, at=len(items): self.open_passage(p, at),
+                "Read or hear a passage, then answer %d questions"
+                % len(p.questions)))
         self.set_menu(self.intro, items)
         # Come back to the button the learner used last.
         self._first = self.menu_box.get_children()[1 + self._last]
@@ -59,6 +67,21 @@ class SubjectSection(Section):
         self.open_activity(QuizView(
             self, quiz.title,
             lambda: sample_questions(quiz.questions, len(quiz.questions))))
+
+    def open_passage(self, passage, position):
+        self._last = position
+        self.open_activity(LessonView(
+            self, [(passage.title, passage.text)],
+            extra=("Answer the _questions",
+                   # After the click ends, as the button itself goes away.
+                   lambda: GLib.idle_add(self.open_questions, passage))))
+
+    def open_questions(self, passage):
+        self.open_activity(QuizView(
+            self, passage.quiz_title,
+            lambda: [shuffled(q) for q in passage.questions],
+            passage=passage))
+        return False
 
     def open_challenge(self, position):
         self._last = position

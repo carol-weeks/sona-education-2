@@ -275,6 +275,19 @@ def alert_label():
     return body_label("", focusable=True)
 
 
+def reading_view(name):
+    """Text to read with the arrow keys. Tab moves on."""
+    view = Gtk.TextView()
+    view.set_editable(False)
+    view.set_cursor_visible(True)
+    view.set_accepts_tab(False)
+    view.set_wrap_mode(Gtk.WrapMode.WORD)
+    view.set_left_margin(8)
+    view.set_right_margin(8)
+    set_a11y(view, name)
+    return view
+
+
 def letter(i):
     return "ABCDEFGH"[i]
 
@@ -387,7 +400,7 @@ class PageSection(Section):
 class QuizView(Gtk.Box):
     """Multiple choice quiz. `factory` returns a fresh list of Questions."""
 
-    def __init__(self, section, title, factory):
+    def __init__(self, section, title, factory, passage=None):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=10)
         self.section = section
         self.ctx = section.ctx
@@ -406,6 +419,11 @@ class QuizView(Gtk.Box):
         self.answered = False
         self.radios = []
 
+        self.passage = passage
+        self.passage_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL,
+                                   spacing=6)
+        if passage:
+            self.add_passage()
         self.progress_label = body_label()
         self.question_label = body_label(focusable=True)
         self.choice_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL,
@@ -430,13 +448,39 @@ class QuizView(Gtk.Box):
             "Sa_ve and leave", lambda *_: section.back(),
             "Your place is kept. Shortcut: Escape")
 
-        for widget in (self.progress_label, self.question_label,
+        for widget in (self.passage_box,
+                       self.progress_label, self.question_label,
                        self.choice_box, self.feedback, self.submit_btn,
                        self.next_btn, self.result_label, self.retry_btn,
                        self.exit_btn, self.leave_btn, self.restart_btn):
             self.pack_start(widget, False, False, 0)
         self.connect("key-press-event", self.on_key)
         self.show_question()
+
+    def add_passage(self):
+        """Keep the passage at hand, above the questions."""
+        self.passage_view = reading_view(
+            "Passage: %s" % self.passage.title)
+        self.passage_view.get_buffer().set_text(self.passage.text)
+        self.passage_view.get_buffer().place_cursor(
+            self.passage_view.get_buffer().get_start_iter())
+        label = Gtk.Label.new_with_mnemonic("_Passage: " + self.passage.title)
+        label.set_xalign(0)
+        label.set_line_wrap(True)
+        label.set_mnemonic_widget(self.passage_view)
+        scroller = Gtk.ScrolledWindow()
+        scroller.set_shadow_type(Gtk.ShadowType.IN)
+        scroller.set_min_content_height(170)
+        scroller.add(self.passage_view)
+        row = button_row()
+        row.pack_start(make_button(
+            "_Read passage aloud", lambda *_: self.ctx.speaker.say(
+                self.passage.text, force=True)), False, False, 0)
+        row.pack_start(make_button(
+            "S_top reading", lambda *_: self.ctx.speaker.stop()),
+            False, False, 0)
+        for widget in (label, scroller, row):
+            self.passage_box.pack_start(widget, False, False, 0)
 
     def start_focus(self):
         return self.question_label
@@ -550,7 +594,8 @@ class QuizView(Gtk.Box):
             comment = "Keep learning and try again. You can do it!"
         text = "%s finished. You scored %d out of %d, which is %d percent. %s" % (
             self.title, self.score, total, pct, comment)
-        for widget in (self.progress_label, self.question_label,
+        for widget in (self.passage_box,
+                       self.progress_label, self.question_label,
                        self.choice_box, self.feedback, self.submit_btn,
                        self.next_btn, self.leave_btn, self.restart_btn):
             widget.hide()
@@ -563,7 +608,8 @@ class QuizView(Gtk.Box):
 
     def on_retry(self, *_):
         self.ctx.progress.forget_place(self.name)
-        view = QuizView(self.section, self.title, self.factory)
+        view = QuizView(self.section, self.title, self.factory,
+                        self.passage)
         self.section.open_activity(view)
 
 
@@ -583,14 +629,8 @@ class LessonView(Gtk.Box):
         self.counter = body_label()
         self.title_label = heading("")
         make_readable(self.title_label)
-        self.text_view = Gtk.TextView()
-        self.text_view.set_editable(False)
-        self.text_view.set_cursor_visible(True)
-        self.text_view.set_accepts_tab(False)
-        self.text_view.set_wrap_mode(Gtk.WrapMode.WORD)
-        self.text_view.set_left_margin(8)
-        self.text_view.set_right_margin(8)
-        set_a11y(self.text_view, "Study sheet")
+        self.text_view = reading_view(
+            "Study sheet" if len(lessons) > 1 else lessons[0][0])
         scroller = Gtk.ScrolledWindow()
         scroller.set_shadow_type(Gtk.ShadowType.IN)
         scroller.set_min_content_height(220)

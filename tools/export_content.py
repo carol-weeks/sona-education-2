@@ -17,7 +17,10 @@ data = {"version": __version__, "subjects": [
     {"name": s.name, "desc": s.description, "quizzes": [
         {"title": z.title, "sheet": z.study_sheet(), "qs": [
             {"q": q.text, "c": q.choices, "a": q.answer, "e": q.explanation}
-            for q in z.questions]} for z in s.quizzes]} for s in SUBJECTS]}
+            for q in z.questions]} for z in s.quizzes], "passages": [
+        {"title": p.title, "text": p.text, "qs": [
+            {"q": q.text, "c": q.choices, "a": q.answer, "e": q.explanation}
+            for q in p.questions]} for p in s.passages]} for s in SUBJECTS]}
 with open(os.path.join(ROOT, "mobile", "www", "content.js"), "w",
           encoding="utf-8") as fh:
     fh.write("// Made by tools/export_content.py. GPL-3.0-or-later.\n")
