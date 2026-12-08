@@ -1,0 +1,56 @@
+@ accounting | Accounting | _Accounting | Money records, budgets, taxes and business numbers
+# Accounting basics
+What is accounting? | Recording and reporting money activity | Printing money | Selling houses | Guarding a bank | It helps people make good decisions about money.
+What is the basic accounting equation? | Assets equal liabilities plus equity | Assets equal sales plus tax | Income equals assets plus rent | Equity equals assets plus liabilities | Both sides must always balance.
+What is an asset? | Something valuable that is owned | Money that is owed to others | A yearly fee | A type of tax | Cash, buildings and equipment are assets.
+What is a liability? | Something that is owed | Cash in the bank | A sale | A company car | A bank loan is a liability.
+What is owner's equity? | The owner's share after debts are subtracted | The total of all sales | The owner's salary | The monthly rent | It is assets minus liabilities.
+What is revenue? | Money earned from sales or services | Money owed on a loan | The cost of rent | The value of a building | It is often called the top line.
+What is an expense? | A cost of running the business | A payment from a customer | Money put in by the owner | A type of asset | Rent, wages and power bills are expenses.
+What is net income? | Revenue minus expenses | Assets minus cash | Revenue plus expenses | Loans plus interest | It is often called the bottom line.
+What is a loss? | When expenses are greater than revenue | When revenue is greater than expenses | When assets equal cash | When a loan is paid off | A business cannot lose money forever.
+A shop has assets of 900 dollars and liabilities of 400 dollars. What is its equity? | 500 dollars | 1,300 dollars | 400 dollars | 900 dollars | 900 minus 400 is 500.
+# Debits and credits
+In double-entry bookkeeping, how many sides does each transaction have? | At least two | Only one | None | Exactly five | Total debits must equal total credits.
+On which side of an account are debits recorded? | The left | The right | The top | The bottom | Credits are on the right.
+What does a debit do to an asset account? | Increases it | Decreases it | Closes it | Nothing | A credit decreases an asset.
+What does a credit do to a liability account? | Increases it | Decreases it | Deletes it | Nothing | A debit decreases a liability.
+What does a credit do to a revenue account? | Increases it | Decreases it | Closes it | Nothing | Sales are recorded as credits.
+Which account is normally increased with a debit? | Rent expense | Sales revenue | Accounts payable | Owner's capital | Expenses and assets normally have debit balances.
+Where are transactions first recorded? | In the journal | In the balance sheet | In the tax return | In the budget | The journal is sometimes called the book of original entry.
+What is the general ledger? | The collection of all accounts | A list of workers | A bank building | A company's logo | Journal entries are posted to it.
+What does a trial balance check? | That total debits equal total credits | That workers arrive on time | That prices are fair | That taxes are paid | It does not catch every kind of mistake.
+A shop buys 50 dollars of supplies with cash. Which account is credited? | Cash | Supplies | Sales | Loans | Cash goes down, so it is credited.
+# Financial statements
+Which statement lists assets, liabilities and equity? | The balance sheet | The income statement | The cash flow statement | The payroll report | It shows one moment in time.
+Which statement shows revenue and expenses? | The income statement | The balance sheet | The bank statement | The invoice | It is also called the profit and loss statement.
+Which statement shows money coming in and going out? | The cash flow statement | The balance sheet | The trial balance | The chart of accounts | It covers operating, investing and financing activities.
+What is accounts receivable? | Money customers owe the business | Money the business owes suppliers | Cash in a drawer | The owner's savings | It is an asset.
+What is accounts payable? | Money the business owes suppliers | Money customers owe the business | Wages paid last year | Cash in the bank | It is a liability.
+What is depreciation? | Spreading an asset's cost over its useful life | A rise in price | Paying a loan early | Hiring new staff | Trucks and machines depreciate. Land does not.
+What is inventory? | Goods a business has to sell | A list of customers | Money in the bank | The workers' hours | It is a current asset.
+What does gross profit equal? | Sales minus cost of goods sold | Sales plus cost of goods sold | Cash minus debts | Sales minus all taxes | Other expenses are subtracted afterwards.
+What does G A A P stand for? | Generally accepted accounting principles | Government audit and payment plan | Gross assets and profits | General annual account program | These are the standard rules in the United States.
+What is an audit? | A careful check of financial records | A loud speech | A type of loan | A sales event | An independent auditor gives an opinion on the statements.
+# Personal money
+What is a budget? | A plan for earning and spending | A record of past taxes | A bank loan | A credit card | It helps you spend less than you earn.
+What is gross pay? | Pay before anything is taken out | Pay after taxes | A yearly bonus | Pay for overtime only | Net pay, or take-home pay, is what is left.
+What is interest on a loan? | The cost of borrowing | The amount first borrowed | The bank's address | A late payment only | The amount first borrowed is the principal.
+What is simple interest for one year on 1,000 dollars at 5 percent? | 50 dollars | 5 dollars | 500 dollars | 105 dollars | Five percent of 1,000 is 50.
+What is compound interest? | Interest earned on interest as well | Interest paid only once | A fee for opening an account | Interest that never changes | It makes savings grow faster over time.
+What does a credit score measure? | How likely you are to repay debts | How much cash you carry | Your job title | Your math ability | Paying on time is the biggest help.
+What is an emergency fund? | Savings for unexpected costs | A government tax | A type of insurance company | Money for a vacation | Many experts suggest three to six months of expenses.
+What does it mean to reconcile a bank account? | Compare your records with the bank's | Close the account | Ask for a loan | Change the password | It helps you find mistakes and fraud.
+What is a need rather than a want? | Basic food | Concert tickets | A video game | A gold watch | Pay for needs first.
+You earn 2,000 dollars and spend 1,700 dollars. How much can you save? | 300 dollars | 370 dollars | 3,700 dollars | 200 dollars | 2,000 minus 1,700 is 300.
+# Taxes, payroll and business
+Which agency collects federal taxes in the United States? | The Internal Revenue Service | The Federal Reserve | The Supreme Court | The Post Office | It is usually called the I R S.
+Which form reports an employee's yearly wages and taxes? | Form W-2 | Form W-9 | Form I-9 | Form 1098 | Employers send it early in the new year.
+Which form does a new employee fill out to set tax withholding? | Form W-4 | Form W-2 | Form 1099 | Form 1040 | It tells the employer how much tax to hold back.
+What is Form 1040? | The individual income tax return | A job application | A bank deposit slip | A business license | Most people file it by mid-April.
+Which taxes does F I C A pay for? | Social Security and Medicare | Roads and bridges | Schools and libraries | National parks | Worker and employer each pay a share.
+What is a tax deduction? | An amount subtracted from taxable income | An extra tax | A late fee | A refund check | A tax credit instead lowers the tax itself.
+What is a sole proprietorship? | A business owned by one person | A business owned by the state | A charity | A company with many shareholders | The owner is personally responsible for its debts.
+What is a dividend? | Profit paid to shareholders | A loan to workers | A type of tax | A cost of goods | Not every company pays one.
+What does it mean to break even? | Revenue equals expenses | Revenue is double the expenses | The business closes | All loans are paid | There is neither profit nor loss.
+What does C P A stand for? | Certified public accountant | Central payment agency | Cash profit account | Company payroll assistant | They must pass a demanding exam.

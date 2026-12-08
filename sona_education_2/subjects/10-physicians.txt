@@ -1,0 +1,56 @@
+@ physicians | Physicians | Ph_ysicians | The body, doctors, medicine and first aid. For learning only. Ask a doctor about your own health.
+# The human body
+Which organ pumps blood? | The heart | The liver | The lungs | The kidney | It beats about 100,000 times a day.
+How many bones does a typical adult have? | 206 | 106 | 306 | 150 | Babies have more, and some join together as they grow.
+What is the largest organ of the body? | The skin | The liver | The brain | The stomach | It protects us and gives us the sense of touch.
+Which organs filter waste from the blood to make urine? | The kidneys | The lungs | The eyes | The tonsils | Most people have two, but can live with one.
+Which blood cells carry oxygen? | Red blood cells | White blood cells | Platelets | Nerve cells | Hemoglobin inside them holds the oxygen.
+Which blood cells fight infection? | White blood cells | Red blood cells | Platelets | Skin cells | They are part of the immune system.
+Which organ makes insulin? | The pancreas | The heart | The bladder | The spleen | Insulin helps sugar move into cells.
+What are the blood vessels that carry blood away from the heart called? | Arteries | Veins | Nerves | Tendons | Veins carry blood back to the heart.
+Where does most nutrient absorption happen? | The small intestine | The mouth | The stomach | The large intestine | It is about 20 feet long in adults.
+What joins muscle to bone? | Tendons | Ligaments | Cartilage | Arteries | Ligaments join bone to bone.
+# Types of doctors
+Which doctor treats children? | A pediatrician | A geriatrician | A radiologist | A podiatrist | A geriatrician cares for older people.
+Which doctor specializes in the heart? | A cardiologist | A neurologist | A dermatologist | A urologist | Cardio means heart.
+Which doctor specializes in the skin? | A dermatologist | A cardiologist | An oncologist | A pathologist | Derm means skin.
+Which doctor is a medical and surgical eye specialist? | An ophthalmologist | An optician | An otologist | An orthodontist | An optometrist gives eye exams, and an optician fits glasses.
+Which doctor treats cancer? | An oncologist | An allergist | A nephrologist | A pediatrician | Onco refers to tumors.
+Which doctor treats the brain and nerves? | A neurologist | A nephrologist | A cardiologist | A rheumatologist | Neuro means nerve.
+Which doctor specializes in kidneys? | A nephrologist | A neurologist | A hematologist | A pulmonologist | Nephro means kidney.
+Which doctor gives medicine so patients sleep during surgery? | An anesthesiologist | A radiologist | A dentist | A pathologist | They watch breathing and heart rate throughout.
+Which doctor reads X-rays and scans? | A radiologist | A surgeon | A psychiatrist | An internist | They look for problems inside the body.
+Which doctor delivers babies? | An obstetrician | An orthopedist | An optometrist | An oncologist | Many are also gynecologists.
+# Medical words and tests
+What does the suffix itis mean? | Inflammation | Removal | Pain-free | Study of | Arthritis is inflammation of the joints.
+What does the suffix ectomy mean? | Surgical removal | Inflammation | Fever | Blood | An appendectomy removes the appendix.
+What does the prefix hyper mean? | Too much or high | Too little or low | Inside | Before | Hypertension is high blood pressure. Hypo means low.
+What does a doctor use to listen to the heart? | A stethoscope | An otoscope | A thermometer | A scalpel | An otoscope is for looking in the ear.
+What does an electrocardiogram record? | The heart's electrical activity | Brain waves | Blood sugar | Lung size | It is called an E C G or E K G.
+What is a diagnosis? | Identifying a disease | Curing a disease | Preventing a disease | Paying for treatment | A prognosis is the likely outcome.
+What is the difference between a sign and a symptom? | A symptom is felt, and a sign can be measured | A sign is always worse | A symptom is only on the skin | There is no difference | Pain is a symptom, and a measured fever is a sign.
+What does chronic mean? | Lasting a long time | Very sudden | Easily spread | Always deadly | Acute means sudden or short.
+Which blood pressure is considered normal for most adults? | Below 120 over 80 | 140 over 95 | 160 over 100 | 180 over 120 | The top number is pressure when the heart squeezes.
+What is normal average body temperature? | About 98.6 degrees Fahrenheit | About 90 degrees Fahrenheit | About 104 degrees Fahrenheit | About 110 degrees Fahrenheit | That is 37 degrees Celsius. It varies a little.
+# Diseases and prevention
+Which type of germ do antibiotics fight? | Bacteria | Viruses | Allergies | Vitamins | They do not work on colds or flu.
+What does a vaccine do? | Trains the immune system | Cures broken bones | Lowers blood sugar | Replaces sleep | The body learns to recognize the germ.
+Who made the first successful smallpox vaccine? | Edward Jenner | Alexander Fleming | Jonas Salk | Joseph Lister | He used the milder cowpox in 1796.
+Who discovered penicillin? | Alexander Fleming | Edward Jenner | Louis Pasteur | Robert Koch | He noticed a mold killing bacteria in 1928.
+What happens in type 1 diabetes? | The body makes little or no insulin | The body makes too much insulin | The heart is too large | The bones get weak | People with it need to take insulin.
+What is asthma? | A disease that narrows the airways | A skin rash | A heart attack | A joint injury | Inhalers can open the airways.
+What is glaucoma? | An eye disease that damages the optic nerve | A lung infection | A bone disease | A type of cancer | It can cause blindness, and regular eye exams can catch it early.
+Which habit is the leading cause of preventable death in the United States? | Smoking | Drinking coffee | Reading | Swimming | Quitting helps at any age.
+What is one of the best ways to stop germs spreading? | Washing your hands | Sharing cups | Holding your breath | Wearing perfume | Soap and water for 20 seconds works well.
+What was the Hippocratic Oath? | A doctors' promise of ethical care | A hospital bill | A soldier's pledge | A kind of medicine | It is named after Hippocrates of ancient Greece.
+# First aid and patient care
+What number do you call for an emergency in the United States? | 911 | 411 | 311 | 211 | Stay on the line until they tell you to hang up.
+What does C P R stand for? | Cardiopulmonary resuscitation | Central patient record | Careful patient rest | Critical pain relief | It keeps blood moving when the heart stops.
+How fast should chest compressions be? | 100 to 120 each minute | 20 to 40 each minute | 60 to 70 each minute | 200 to 220 each minute | The beat of the song Stayin' Alive is about right.
+What should you do first for heavy bleeding? | Press firmly on the wound | Wash it for ten minutes | Give the person food | Make the person walk | Use a clean cloth and call 911.
+Which word helps you remember the signs of a stroke? | FAST | HELP | SAFE | STOP | Face drooping, arm weakness, speech trouble, time to call 911.
+Which is a common sign of a heart attack? | Chest pressure or pain | Itchy feet | Hiccups | A runny nose | Pain may spread to the arm, back or jaw. Call 911.
+What helps stop a severe allergic reaction? | Epinephrine | Aspirin | Insulin | Vitamin C | Use an auto-injector, and then call 911.
+What should you do for someone having a seizure? | Keep them safe and time the seizure | Hold them down | Put a spoon in the mouth | Give them water | Call 911 if it lasts more than five minutes.
+What does patient confidentiality mean? | Health information is kept private | Patients may not ask questions | Doctors work in secret | Hospitals have no visitors | In the United States a law called HIPAA helps protect it.
+What is triage? | Deciding who needs care first | A group of three doctors | A type of bandage | A hospital meal | The most urgent patients are seen first.

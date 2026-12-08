@@ -1,0 +1,56 @@
+@ law | Law | _Law | Rights, courts and how the United States legal system works. For learning only. It is not legal advice.
+# The Constitution
+What is the highest law of the United States? | The Constitution | The Declaration of Independence | The Pledge of Allegiance | The Gettysburg Address | No other law may conflict with it.
+What are the first ten amendments called? | The Bill of Rights | The Articles | The Preamble | The Federalist Papers | They were ratified in 1791.
+How many branches does the federal government have? | Three | Two | Four | Five | They are legislative, executive and judicial.
+Which branch makes federal laws? | The legislative branch | The executive branch | The judicial branch | The military | Congress is the legislative branch.
+Which branch interprets the laws? | The judicial branch | The legislative branch | The executive branch | The treasury | It is made up of the courts.
+What is it called when each branch can limit the others? | Checks and balances | Double jeopardy | Due process | Federalism | A presidential veto is an example.
+What is it called when power is shared by national and state governments? | Federalism | Monarchy | Socialism | Colonialism | States make many of their own laws.
+Which case set the power of courts to strike down laws? | Marbury v. Madison | Brown v. Board of Education | Miranda v. Arizona | Gideon v. Wainwright | It was decided in 1803, and the power is called judicial review.
+How many justices sit on the Supreme Court? | Nine | Seven | Twelve | Five | Congress set the number at nine in 1869.
+Who must confirm a Supreme Court justice? | The Senate | The House of Representatives | The state governors | The Army | The president nominates and the Senate confirms.
+# Your rights
+Which amendment protects freedom of speech? | The First | The Second | The Fifth | The Tenth | It also protects religion, press, assembly and petition.
+Which amendment protects against unreasonable searches? | The Fourth | The First | The Eighth | The Nineteenth | Police often need a warrant.
+Which amendment lets you refuse to testify against yourself? | The Fifth | The Second | The Third | The Tenth | People call this pleading the Fifth.
+Which amendment gives the right to a lawyer in criminal cases? | The Sixth | The First | The Fourth | The Ninth | It also promises a speedy and public trial.
+Which amendment bans cruel and unusual punishment? | The Eighth | The Second | The Third | The Sixth | It also bans excessive bail.
+Which amendment ended slavery? | The Thirteenth | The Tenth | The First | The Twenty-first | It was ratified in 1865.
+Which amendment promises equal protection of the laws? | The Fourteenth | The Second | The Eighth | The Sixteenth | It also says states must give due process.
+Which rights warning must police give before questioning someone in custody? | The Miranda warning | The Marbury warning | The Brown warning | The Lemon warning | It includes the right to remain silent.
+Which case ended legal segregation in public schools? | Brown v. Board of Education | Plessy v. Ferguson | Roe v. Wade | Marbury v. Madison | It was decided in 1954.
+What does due process mean? | Fair treatment under the law | Paying dues on time | A quick arrest | A secret trial | It comes from the Fifth and Fourteenth Amendments.
+# Crime and the courts
+What standard of proof is needed to convict someone of a crime? | Beyond a reasonable doubt | More likely than not | A good guess | A majority vote of the public | It is the highest standard in American law.
+What is a felony? | A serious crime | A parking ticket | A civil lawsuit | A type of contract | It can usually bring more than a year in prison.
+What is a misdemeanor? | A less serious crime | A serious crime | A court order | A legal holiday | It usually carries a year or less in jail.
+Who brings a criminal case against a person? | The prosecutor | The defendant | The jury | The bailiff | The prosecutor represents the government.
+Who is the defendant? | The person accused or sued | The judge | The witness | The court reporter | In a criminal case they are presumed innocent.
+What is an arraignment? | A hearing where charges are read and a plea is entered | The final verdict | A jury's lunch break | An appeal | The plea is often guilty or not guilty.
+What does a grand jury decide? | Whether there is enough evidence to charge someone | The final sentence | Who will be the judge | How much a lawyer earns | Its formal charge is called an indictment.
+What is perjury? | Lying under oath | Stealing a car | Starting a fire | Missing work | It is a crime.
+What is double jeopardy? | Being tried twice for the same offense | Two crimes at once | Having two lawyers | Paying a double fine | The Fifth Amendment forbids it.
+What is an appeal? | Asking a higher court to review a decision | Asking for a lunch break | Firing a lawyer | Paying a fine | Appeals courts look for legal errors.
+# Civil law and contracts
+What is a civil case usually about? | A dispute between people or organizations | A murder charge | A war between nations | An election campaign | The loser may have to pay money.
+Who starts a civil lawsuit? | The plaintiff | The defendant | The jury | The sheriff | The plaintiff files a complaint.
+What is the usual standard of proof in a civil case? | Preponderance of the evidence | Beyond a reasonable doubt | Absolute certainty | Probable cause | It means more likely than not.
+What is a contract? | An agreement the law will enforce | Any friendly chat | A newspaper story | A police report | It can be written or spoken.
+Which of these is needed for a contract? | Offer and acceptance | A gold seal | A judge's signature | A family member | Each side must also give something of value, called consideration.
+What is a tort? | A civil wrong that causes harm | A kind of crime lab | A court clerk | A marriage license | Negligence is a common tort.
+What is negligence? | Failing to use reasonable care | Doing harm on purpose | Being late to court | Refusing to vote | Not cleaning up a known spill in a store is an example.
+What is defamation? | A false statement that harms someone's reputation | A loud noise | A tax refund | A true statement in a book | Written defamation is libel, and spoken defamation is slander.
+What are damages in a lawsuit? | Money paid for a loss or injury | Broken furniture in court | Court holidays | Lawyers' notes | They aim to make up for harm.
+What is mediation? | A neutral person helps both sides agree | A jury decides in secret | A doctor examines the judge | One side simply gives up | It is often cheaper than a trial.
+# Everyday law
+What does the Americans with Disabilities Act do? | Bans discrimination against people with disabilities | Sets the voting age | Raises income tax | Creates national parks | It became law in 1990.
+What is a reasonable accommodation at work? | A change that lets a person with a disability do the job | A free hotel room | A longer vacation for all | A pay cut | A screen reader for a blind worker is an example.
+Under the A D A, what may a business ask about a service dog? | Whether it is needed because of a disability | The owner's medical records | The dog's birth certificate | A fee for the dog | They may also ask what task the dog is trained to do.
+What is a will? | A document saying who receives your property after death | A promise to marry | A court fine | A rental form | Each state has its own rules for making one.
+What does a power of attorney do? | Lets someone act for you | Makes you a lawyer | Cancels your debts | Starts a lawsuit | It can cover money or health care decisions.
+What is a lease? | A contract to rent property | A type of loan for cars only | A property tax | A building permit | Read it carefully before you sign.
+What does copyright protect? | Original creative works | Secret recipes only | Company logos only | New machines only | Books, songs and software can be copyrighted.
+What does a patent protect? | An invention | A poem | A brand name | A phone number | A trademark protects a brand name or logo.
+What is the youngest age at which every state must let citizens vote? | 18 | 16 | 21 | 25 | The Twenty-sixth Amendment set it in 1971.
+What does pro bono legal help mean? | Legal work done for free | Legal work at double the price | Help only for judges | Help by telephone only | The Latin phrase means for the public good.

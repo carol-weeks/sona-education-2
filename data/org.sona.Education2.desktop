@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Sona Education 2
+GenericName=Learning Apps
+Comment=Quizzes in ten subjects, for blind and sighted learners
+Exec=sona-education-2
+Icon=org.sona.Education2
+Terminal=false
+Categories=Education;
+Keywords=education;quiz;psychology;writing;law;accounting;history;math;science;technology;medicine;accessible;blind;
+StartupNotify=true

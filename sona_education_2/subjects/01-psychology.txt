@@ -1,0 +1,56 @@
+@ psychology | Psychology | _Psychology | How people think, feel, learn and act
+# Foundations of psychology
+What is psychology? | The scientific study of mind and behavior | The study of the stars | The treatment of broken bones | The study of ancient buildings | It looks at both what people do and what goes on in the mind.
+Who opened the first psychology laboratory, in 1879? | Wilhelm Wundt | Sigmund Freud | B. F. Skinner | Carl Rogers | His laboratory was in Leipzig, Germany.
+Who founded psychoanalysis? | Sigmund Freud | Ivan Pavlov | John Watson | Abraham Maslow | Freud believed that hidden, unconscious wishes shape what we do.
+Which approach studies only actions that can be observed? | Behaviorism | Psychoanalysis | Humanism | Structuralism | John Watson and B. F. Skinner were famous behaviorists.
+Which approach stresses personal growth and free will? | Humanistic psychology | Behaviorism | Biological psychology | Psychoanalysis | Carl Rogers and Abraham Maslow led this approach.
+In an experiment, what does the researcher change on purpose? | The independent variable | The dependent variable | The control group | The conclusion | The dependent variable is the result that is measured.
+What is a placebo? | A fake treatment with no active ingredient | A strong medicine | A type of survey | A written promise | It shows how much people improve just because they expect to.
+What does a correlation show? | That two things are related | That one thing causes another | That an idea is false | That a study was unfair | Correlation alone does not prove cause.
+What does informed consent mean in research? | People agree after learning about the study | People are paid to keep quiet | The results are kept secret | The doctor chooses for everyone | It is a basic rule for treating people fairly.
+What is a case study? | A close look at one person or small group | A survey of thousands of people | A test on animals only | A report on a court trial | It gives rich detail but may not apply to everyone.
+# The brain and senses
+What are nerve cells called? | Neurons | Platelets | Hormones | Enzymes | The brain has roughly 86 billion neurons.
+What is the tiny gap between two neurons called? | The synapse | The axon | The cortex | The stem | Chemical messengers cross this gap.
+What are the brain's chemical messengers called? | Neurotransmitters | Vitamins | Antibodies | Red cells | Dopamine and serotonin are examples.
+Which part of the brain is most linked with balance and coordination? | The cerebellum | The amygdala | The hippocampus | The occipital lobe | It sits at the lower back of the brain.
+Which part of the brain is most linked with fear? | The amygdala | The cerebellum | The brain stem | The occipital lobe | It helps us react quickly to danger.
+Which part of the brain helps form new memories? | The hippocampus | The brain stem | The cerebellum | The optic nerve | Damage to it can make it hard to remember new events.
+Which lobe of the brain mainly handles vision? | The occipital lobe | The frontal lobe | The temporal lobe | The parietal lobe | In blind people this area can also help with touch and braille reading.
+Which lobe is most linked with planning and decisions? | The frontal lobe | The occipital lobe | The temporal lobe | The parietal lobe | It keeps developing into the twenties.
+What is neuroplasticity? | The brain's ability to change with experience | A disease of the nerves | A plastic model of the brain | The hardening of the skull | It is how we learn and recover after injuries.
+What is the sense of body position called? | Proprioception | Olfaction | Gustation | Perception | It lets you touch your nose without looking.
+# Learning and memory
+Whose dogs learned to drool at a signal? | Ivan Pavlov's | Jean Piaget's | Carl Jung's | Albert Bandura's | This kind of learning is called classical conditioning.
+In operant conditioning, what does reinforcement do? | Makes a behavior more likely | Makes a behavior less likely | Erases a memory | Measures intelligence | A reward for homework is one example.
+What is negative reinforcement? | Removing something unpleasant to encourage a behavior | Shouting at someone | Taking away a favorite toy | Giving a bad grade | A seat belt chime that stops when you buckle up is an example.
+What did Albert Bandura's Bobo doll study show? | Children copy what they see others do | Children cannot learn by watching | Dolls help babies sleep | Rewards never work | This is called observational learning.
+About how long does short-term memory last without practice? | Less than a minute | One week | One year | A lifetime | Often it fades in 20 to 30 seconds.
+What is grouping information into small sets called? | Chunking | Cramming | Priming | Forgetting | Phone numbers are easier to remember in chunks.
+Which kind of memory lets you ride a bicycle? | Procedural memory | Semantic memory | Sensory memory | Episodic memory | It is memory for how to do things.
+Which kind of memory holds your own life events? | Episodic memory | Procedural memory | Semantic memory | Sensory memory | Remembering your last birthday is an example.
+Which study plan works best for long-term memory? | Short sessions spread over days | One long session the night before | Reading while asleep | Never testing yourself | This is called the spacing effect.
+What is a mnemonic? | A trick that helps you remember | A memory disease | A kind of brain scan | A sleep stage | A rhyme or a word made from first letters can be a mnemonic.
+# Growing up and personality
+Who described four stages of children's thinking? | Jean Piaget | Ivan Pavlov | Wilhelm Wundt | Stanley Milgram | He studied how children's reasoning changes with age.
+What is object permanence? | Knowing things exist when you cannot sense them | Keeping a toy forever | Fear of new objects | Naming every object | Babies develop it during their first two years.
+What is attachment? | The emotional bond between child and caregiver | A file sent by email | A type of memory loss | The fear of heights | Mary Ainsworth studied different attachment styles.
+Who described eight stages of life, each with a challenge? | Erik Erikson | B. F. Skinner | John Watson | Ivan Pavlov | His stages run from infancy to old age.
+According to Erikson, what is the main challenge for teenagers? | Finding identity | Learning to walk | Learning trust | Looking back on life | He called it identity versus role confusion.
+What does nature versus nurture ask about? | Genes compared with experience | Plants compared with animals | City life compared with farms | Sleep compared with exercise | Most traits come from both.
+Which of these is one of the Big Five personality traits? | Extraversion | Height | Handwriting | Eye color | The others are openness, conscientiousness, agreeableness and neuroticism.
+What does conscientiousness mean? | Being organized and dependable | Being awake | Being shy | Being easily angered | It is one of the Big Five traits.
+What is at the base of Maslow's hierarchy of needs? | Physical needs like food and water | Fame | Self-actualization | Friendship | Safety comes next, then love, esteem and self-actualization.
+What is self-esteem? | How much you value yourself | How tall you are | Your test scores | Your number of friends | Healthy self-esteem helps people cope with setbacks.
+# Mental health and social life
+What is a phobia? | A strong, lasting fear of something specific | A love of music | A type of headache | A memory trick | Gradual, safe exposure often helps.
+Which of these is a common sign of depression? | Losing interest in things you enjoyed | Feeling hungry at lunchtime | Laughing at a joke | Being tired after a race | Depression is treatable, and asking for help is a strong step.
+What does cognitive behavioral therapy work on? | Unhelpful thoughts and actions | Broken bones | Eyesight | Handwriting | It is often shortened to C B T.
+What is the main difference between a psychiatrist and most psychologists? | A psychiatrist is a medical doctor | A psychiatrist works only with children | A psychologist never does therapy | A psychologist always does surgery | Psychiatrists can prescribe medicine.
+What telephone number reaches the crisis lifeline in the United States? | 988 | 311 | 411 | 711 | You can call or text it at any time, day or night.
+What is the bystander effect? | People help less when others are present | People help more in big crowds | People remember faces better at night | People copy their parents | Giving one person a clear task helps break it.
+What did Solomon Asch's line studies examine? | Conformity | Sleep | Hunger | Memory for music | Many people gave a wrong answer to match the group.
+What did Stanley Milgram study? | Obedience to authority | Color vision | Baby talk | Dreams | Many people obeyed orders that seemed to hurt someone.
+What is confirmation bias? | Noticing facts that fit what you already believe | Changing your mind every day | Forgetting people's names | Always agreeing with a doctor | Looking for opposing evidence helps reduce it.
+What is empathy? | Understanding another person's feelings | Giving orders | Feeling nothing | Winning an argument | It helps build strong relationships.
