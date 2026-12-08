@@ -165,7 +165,7 @@ function signIn() {
   loadUser(null);
   if (last) { const s = store.get("user:" + last, {}); if (s.settings) { Object.assign(me.settings, s.settings); applyLooks(); } }
   page("Sign in", null, [
-    para("Welcome to Sona Education 2, for blind and sighted learners. Sign in so your progress is saved."),
+    para("Welcome to Sona Education 2, with college level quizzes for blind and sighted students. Sign in so your progress is saved."),
     ...users.map(u => button("Sign in as " + u.name, () => { if (u.hash) askPassword(u); else { loadUser(u.name); home(); } }, u.hash ? "Needs a password" : "")),
     button("Create a new profile", createProfile), button("Continue as guest", () => { loadUser(null); home(); }, "Progress is not saved")
   ], "Choose a profile, create a new profile, or continue as guest.");

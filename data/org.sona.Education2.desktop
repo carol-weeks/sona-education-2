@@ -2,7 +2,7 @@
 Type=Application
 Name=Sona Education 2
 GenericName=Learning Apps
-Comment=Quizzes in ten subjects, for blind and sighted learners
+Comment=College level quizzes in ten subjects, for blind and sighted students
 Exec=sona-education-2
 Icon=org.sona.Education2
 Terminal=false

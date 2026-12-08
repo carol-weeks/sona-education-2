@@ -69,8 +69,8 @@ class Home(Gtk.Box):
         self.user_label = body_label(focusable=True)
         self.pack_start(self.user_label, False, False, 0)
         self.pack_start(body_label(
-            "Learning for everyone, for blind and sighted learners of all "
-            "ages. Use Tab and Shift Tab to move between buttons, Enter to "
+            "College level quizzes, for blind and sighted students. "
+            "Use Tab and Shift Tab to move between buttons, Enter to "
             "choose, and Escape to go back."), False, False, 0)
 
         grid = Gtk.Grid(column_spacing=12, row_spacing=12)

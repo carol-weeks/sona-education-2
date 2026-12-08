@@ -1,56 +1,56 @@
-@ physicians | Physicians | Ph_ysicians | The body, doctors, medicine and first aid. For learning only. Ask a doctor about your own health.
-# The human body
-Which organ pumps blood? | The heart | The liver | The lungs | The kidney | It beats about 100,000 times a day.
-How many bones does a typical adult have? | 206 | 106 | 306 | 150 | Babies have more, and some join together as they grow.
-What is the largest organ of the body? | The skin | The liver | The brain | The stomach | It protects us and gives us the sense of touch.
-Which organs filter waste from the blood to make urine? | The kidneys | The lungs | The eyes | The tonsils | Most people have two, but can live with one.
-Which blood cells carry oxygen? | Red blood cells | White blood cells | Platelets | Nerve cells | Hemoglobin inside them holds the oxygen.
-Which blood cells fight infection? | White blood cells | Red blood cells | Platelets | Skin cells | They are part of the immune system.
-Which organ makes insulin? | The pancreas | The heart | The bladder | The spleen | Insulin helps sugar move into cells.
-What are the blood vessels that carry blood away from the heart called? | Arteries | Veins | Nerves | Tendons | Veins carry blood back to the heart.
-Where does most nutrient absorption happen? | The small intestine | The mouth | The stomach | The large intestine | It is about 20 feet long in adults.
-What joins muscle to bone? | Tendons | Ligaments | Cartilage | Arteries | Ligaments join bone to bone.
-# Types of doctors
-Which doctor treats children? | A pediatrician | A geriatrician | A radiologist | A podiatrist | A geriatrician cares for older people.
-Which doctor specializes in the heart? | A cardiologist | A neurologist | A dermatologist | A urologist | Cardio means heart.
-Which doctor specializes in the skin? | A dermatologist | A cardiologist | An oncologist | A pathologist | Derm means skin.
-Which doctor is a medical and surgical eye specialist? | An ophthalmologist | An optician | An otologist | An orthodontist | An optometrist gives eye exams, and an optician fits glasses.
-Which doctor treats cancer? | An oncologist | An allergist | A nephrologist | A pediatrician | Onco refers to tumors.
-Which doctor treats the brain and nerves? | A neurologist | A nephrologist | A cardiologist | A rheumatologist | Neuro means nerve.
-Which doctor specializes in kidneys? | A nephrologist | A neurologist | A hematologist | A pulmonologist | Nephro means kidney.
-Which doctor gives medicine so patients sleep during surgery? | An anesthesiologist | A radiologist | A dentist | A pathologist | They watch breathing and heart rate throughout.
-Which doctor reads X-rays and scans? | A radiologist | A surgeon | A psychiatrist | An internist | They look for problems inside the body.
-Which doctor delivers babies? | An obstetrician | An orthopedist | An optometrist | An oncologist | Many are also gynecologists.
-# Medical words and tests
-What does the suffix itis mean? | Inflammation | Removal | Pain-free | Study of | Arthritis is inflammation of the joints.
-What does the suffix ectomy mean? | Surgical removal | Inflammation | Fever | Blood | An appendectomy removes the appendix.
-What does the prefix hyper mean? | Too much or high | Too little or low | Inside | Before | Hypertension is high blood pressure. Hypo means low.
-What does a doctor use to listen to the heart? | A stethoscope | An otoscope | A thermometer | A scalpel | An otoscope is for looking in the ear.
-What does an electrocardiogram record? | The heart's electrical activity | Brain waves | Blood sugar | Lung size | It is called an E C G or E K G.
-What is a diagnosis? | Identifying a disease | Curing a disease | Preventing a disease | Paying for treatment | A prognosis is the likely outcome.
-What is the difference between a sign and a symptom? | A symptom is felt, and a sign can be measured | A sign is always worse | A symptom is only on the skin | There is no difference | Pain is a symptom, and a measured fever is a sign.
-What does chronic mean? | Lasting a long time | Very sudden | Easily spread | Always deadly | Acute means sudden or short.
-Which blood pressure is considered normal for most adults? | Below 120 over 80 | 140 over 95 | 160 over 100 | 180 over 120 | The top number is pressure when the heart squeezes.
-What is normal average body temperature? | About 98.6 degrees Fahrenheit | About 90 degrees Fahrenheit | About 104 degrees Fahrenheit | About 110 degrees Fahrenheit | That is 37 degrees Celsius. It varies a little.
-# Diseases and prevention
-Which type of germ do antibiotics fight? | Bacteria | Viruses | Allergies | Vitamins | They do not work on colds or flu.
-What does a vaccine do? | Trains the immune system | Cures broken bones | Lowers blood sugar | Replaces sleep | The body learns to recognize the germ.
-Who made the first successful smallpox vaccine? | Edward Jenner | Alexander Fleming | Jonas Salk | Joseph Lister | He used the milder cowpox in 1796.
-Who discovered penicillin? | Alexander Fleming | Edward Jenner | Louis Pasteur | Robert Koch | He noticed a mold killing bacteria in 1928.
-What happens in type 1 diabetes? | The body makes little or no insulin | The body makes too much insulin | The heart is too large | The bones get weak | People with it need to take insulin.
-What is asthma? | A disease that narrows the airways | A skin rash | A heart attack | A joint injury | Inhalers can open the airways.
-What is glaucoma? | An eye disease that damages the optic nerve | A lung infection | A bone disease | A type of cancer | It can cause blindness, and regular eye exams can catch it early.
-Which habit is the leading cause of preventable death in the United States? | Smoking | Drinking coffee | Reading | Swimming | Quitting helps at any age.
-What is one of the best ways to stop germs spreading? | Washing your hands | Sharing cups | Holding your breath | Wearing perfume | Soap and water for 20 seconds works well.
-What was the Hippocratic Oath? | A doctors' promise of ethical care | A hospital bill | A soldier's pledge | A kind of medicine | It is named after Hippocrates of ancient Greece.
-# First aid and patient care
-What number do you call for an emergency in the United States? | 911 | 411 | 311 | 211 | Stay on the line until they tell you to hang up.
-What does C P R stand for? | Cardiopulmonary resuscitation | Central patient record | Careful patient rest | Critical pain relief | It keeps blood moving when the heart stops.
-How fast should chest compressions be? | 100 to 120 each minute | 20 to 40 each minute | 60 to 70 each minute | 200 to 220 each minute | The beat of the song Stayin' Alive is about right.
-What should you do first for heavy bleeding? | Press firmly on the wound | Wash it for ten minutes | Give the person food | Make the person walk | Use a clean cloth and call 911.
-Which word helps you remember the signs of a stroke? | FAST | HELP | SAFE | STOP | Face drooping, arm weakness, speech trouble, time to call 911.
-Which is a common sign of a heart attack? | Chest pressure or pain | Itchy feet | Hiccups | A runny nose | Pain may spread to the arm, back or jaw. Call 911.
-What helps stop a severe allergic reaction? | Epinephrine | Aspirin | Insulin | Vitamin C | Use an auto-injector, and then call 911.
-What should you do for someone having a seizure? | Keep them safe and time the seizure | Hold them down | Put a spoon in the mouth | Give them water | Call 911 if it lasts more than five minutes.
-What does patient confidentiality mean? | Health information is kept private | Patients may not ask questions | Doctors work in secret | Hospitals have no visitors | In the United States a law called HIPAA helps protect it.
-What is triage? | Deciding who needs care first | A group of three doctors | A type of bandage | A hospital meal | The most urgent patients are seen first.
+@ physicians | Physicians | Ph_ysicians | College pre-med: anatomy, physiology, pathology, pharmacology and medical ethics. For learning only. Ask a doctor about your own health.
+# Anatomy
+Which heart valve lies between the left atrium and left ventricle? | Mitral | Tricuspid | Aortic | Pulmonary | It is also called the bicuspid valve.
+Which nerve drives the diaphragm? | Phrenic | Vagus | Intercostal | Accessory | It arises from C 3, 4 and 5, which keep the diaphragm alive.
+Which nerve is compressed in carpal tunnel syndrome? | Median | Ulnar | Radial | Axillary | It supplies the thumb side of the palm.
+Which cranial nerve carries vision? | Two, the optic | Three, the oculomotor | Five, the trigeminal | Seven, the facial | Cranial nerve three moves most of the eye muscles.
+Which rotator cuff muscle is most often torn? | Supraspinatus | Subscapularis | Teres minor | Infraspinatus | It starts abduction of the arm.
+Which vessels supply the heart muscle? | Coronary arteries | Carotid arteries | Pulmonary arteries | Bronchial arteries | They branch from the base of the aorta.
+Distal means what? | Farther from the point of attachment | Closer to the midline | Toward the front | Toward the head | The wrist is distal to the elbow.
+Which vein brings nutrient-rich blood from the gut to the liver? | Hepatic portal vein | Inferior vena cava | Renal vein | Splenic artery | Drugs taken by mouth pass through the liver first.
+The femur meets the pelvis at which socket? | Acetabulum | Glenoid | Olecranon | Foramen magnum | The glenoid is at the shoulder.
+Which part of the retina gives the sharpest vision? | Fovea | Optic disc | Choroid | Ciliary body | The optic disc is the blind spot.
+# Physiology
+What is the heart's normal pacemaker? | S A node | A V node | Bundle of His | Purkinje fibers | It sits in the wall of the right atrium.
+Heart rate is 70 and stroke volume is 70 milliliters. Cardiac output is about what? | 4.9 liters per minute | 1 liter per minute | 490 milliliters per minute | 9.8 liters per minute | Multiply heart rate by stroke volume.
+What shifts the oxygen-hemoglobin curve to the right? | Higher carbon dioxide and temperature | Lower temperature | Higher p H | Fetal hemoglobin | A right shift releases more oxygen to tissues.
+Where is most filtered sodium reabsorbed in the kidney? | Proximal tubule | Distal tubule | Collecting duct | Bladder | About two thirds is reabsorbed there.
+What does antidiuretic hormone do? | Increases water reabsorption | Increases urine volume | Raises blood sugar | Lowers calcium | It inserts aquaporins in the collecting duct.
+Which hormone raises blood calcium? | Parathyroid hormone | Calcitonin | Insulin | Aldosterone | It acts on bone, on kidney and through vitamin D.
+Angiotensin converting enzyme is found mainly where? | Lungs | Liver | Kidney medulla | Stomach | It turns angiotensin 1 into angiotensin 2.
+Which cells secrete insulin? | Beta cells | Alpha cells | Delta cells | Acinar cells | Alpha cells secrete glucagon.
+Rapid, deep breathing from anxiety causes what? | Respiratory alkalosis | Respiratory acidosis | Metabolic acidosis | Metabolic alkalosis | Carbon dioxide falls, so p H rises.
+Which hormone surge triggers ovulation? | L H | F S H | Prolactin | Progesterone | It is luteinizing hormone, from the pituitary.
+# Pathology and immunology
+Which cells make antibodies? | Plasma cells | Neutrophils | Mast cells | Platelets | They develop from B cells.
+Which antibody class crosses the placenta? | IgG | IgM | IgA | IgE | IgE is linked with allergy.
+H I V mainly infects which cells? | C D 4 helper T cells | C D 8 T cells | B cells | Red blood cells | C D 4 counts help guide care.
+Anaphylaxis is which type of hypersensitivity? | Type 1 | Type 2 | Type 3 | Type 4 | It is IgE-mediated. A poison ivy rash is type 4.
+Gram-positive bacteria stain purple because of thick what? | Peptidoglycan | Outer membrane | Capsule | Cytoplasm | Gram-negative bacteria look pink.
+Which cardiac marker is preferred for diagnosing a heart attack? | Troponin | Amylase | Bilirubin | Creatinine | It is released when heart muscle is damaged.
+A cancer arising from epithelial tissue is called what? | Carcinoma | Sarcoma | Lymphoma | Leukemia | Sarcomas arise from connective tissue.
+Sickle cell disease results from what? | A point mutation in beta globin | An extra chromosome | Iron deficiency | A virus | Valine replaces glutamic acid at position six.
+Retinitis pigmentosa usually affects what first? | Night and side vision | Central color vision | Reading vision | Eye movement | Rods tend to fail before cones.
+What hemoglobin A 1 c level indicates diabetes? | 6.5 percent or higher | 4 percent | 5 percent | 5.7 percent | From 5.7 to 6.4 is called prediabetes.
+# Pharmacology and clinical reasoning
+Drugs ending in "pril" such as lisinopril do what? | Inhibit angiotensin converting enzyme | Block beta receptors | Block calcium channels | Increase urine only | A dry cough is a known side effect.
+Drugs ending in "olol" are usually what? | Beta blockers | Statins | Antibiotics | Opioids | Metoprolol is one. They slow the heart.
+Statins inhibit which enzyme? | HMG-CoA reductase | Cyclooxygenase | Lipase | Amylase | This lowers cholesterol production in the liver.
+Which drug reverses opioid overdose? | Naloxone | Flumazenil | Atropine | Protamine | Flumazenil reverses benzodiazepines.
+Acetaminophen overdose is treated with what? | N-acetylcysteine | Vitamin K | Naloxone | Glucagon | It restores glutathione and protects the liver.
+After two half-lives, how much of a drug remains? | 25 percent | 50 percent | 12.5 percent | 0 percent | It halves each time.
+Sensitivity measures what? | Share of people with disease who test positive | Share of healthy people who test negative | Chance that a positive test is correct | Cost of the test | Testing negative when healthy is specificity.
+When a disease is rarer, a positive test's predictive value does what? | Falls | Rises | Stays equal | Becomes 100 percent | More of the positives are false.
+What is the strongest single study design for testing a treatment? | Randomized controlled trial | Case report | Case-control study | Expert opinion | Systematic reviews combine several trials.
+A treatment cuts risk from 10 percent to 8 percent. What is the number needed to treat? | 50 | 2 | 20 | 100 | One divided by the absolute reduction, 0.02, is 50.
+# Ethics, history and public health
+The four principles of medical ethics are autonomy, beneficence, justice and what? | Nonmaleficence | Obedience | Efficiency | Secrecy | It means do no harm. Beauchamp and Childress framed the four.
+Which must a patient have to give informed consent? | Decision-making capacity | A college degree | A family member present | Insurance | Capacity is specific to each decision.
+The Tuskegee study wronged Black men by doing what? | Withholding syphilis treatment | Giving an unsafe vaccine | Performing surgery | Refusing admission | It led to the Belmont Report of 1979.
+Whose cancer cells, taken without consent, became the HeLa line? | Henrietta Lacks | Rosalind Franklin | Mary Mallon | Fannie Lou Hamer | Her cells helped polio vaccine research.
+The Tarasoff ruling concerns a duty to do what? | Protect identifiable potential victims | Treat all patients free | Report every illness | Continue life support | It limits confidentiality in therapy.
+Who traced London cholera to the Broad Street pump? | John Snow | Edward Jenner | Robert Koch | Joseph Lister | His 1854 work helped found epidemiology.
+Who urged hand washing to prevent childbed fever in the 1840s? | Ignaz Semmelweis | Louis Pasteur | Rudolf Virchow | William Osler | His colleagues largely rejected his findings.
+What does an R naught of 3 mean? | Each case infects about three others in a susceptible population | Three percent die | It lasts three weeks | Three doses are needed | Simple herd immunity is 1 minus 1 over R naught.
+What is the difference between incidence and prevalence? | Incidence counts new cases, and prevalence counts existing ones | Prevalence counts only deaths | Incidence counts recoveries | They are the same | A long-lasting disease has high prevalence.
+A mammogram for a person without symptoms is which prevention? | Secondary | Primary | Tertiary | Quaternary | Primary prevents disease, and tertiary limits harm from it.

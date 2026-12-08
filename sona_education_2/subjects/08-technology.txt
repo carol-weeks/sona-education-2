@@ -1,56 +1,56 @@
-@ technology | Technology | _Technology | Computers, the internet, safety, accessibility and coding
-# Computer basics
-What does C P U stand for? | Central processing unit | Computer power user | Central program utility | Common print unit | It carries out the computer's instructions.
-What is R A M used for? | Short-term working memory | Permanent storage | Printing pages | Cooling the computer | It is cleared when the power goes off.
-Which of these is hardware? | A keyboard | A web browser | An operating system | A spreadsheet program | Hardware is any part you can touch.
-What is an operating system? | Software that runs the computer | A medical machine | A type of keyboard | A website | Linux, Windows and Android are examples.
-How many bits are in one byte? | 8 | 2 | 10 | 16 | A bit is a single zero or one.
-Which is the largest amount of data? | One terabyte | One gigabyte | One megabyte | One kilobyte | A terabyte is about a thousand gigabytes.
-Which numbers does binary use? | Zero and one | One and two | Zero to nine | One to ten | Computers store everything as zeros and ones.
-Which is an output device? | A speaker | A mouse | A microphone | A keyboard | Output devices bring information out to you.
-What does an S S D do? | Stores files | Shows pictures | Plays sound | Connects to wifi | It is faster than a spinning hard disk.
-What is a backup? | An extra copy of your data | A spare keyboard | A slow computer | An old monitor | Keep at least one copy in a different place.
-# The internet
-What is the internet? | A worldwide network of computers | A single giant computer | A computer program | A phone company | Millions of networks connect together.
-What does U R L mean? | Uniform resource locator | User remote login | Universal radio link | United research library | It is a web address.
-Who invented the World Wide Web? | Tim Berners-Lee | Bill Gates | Steve Jobs | Alan Turing | He proposed it in 1989.
-What does the S in H T T P S stand for? | Secure | Server | Speed | Simple | It means the connection is encrypted.
-What is a web browser? | A program for viewing websites | A search through a library | A type of cable | A computer virus | Firefox and Chrome are browsers.
-What does a search engine do? | Finds information on the web | Repairs computers | Sends paper mail | Powers a car | It keeps an index of web pages.
-What does a router do? | Directs data between networks | Prints documents | Stores photos | Charges batteries | Your home router links you to the internet.
-What is cloud storage? | Saving files on internet servers | Saving files in the weather | A foggy screen | A hidden folder | You can reach the files from many devices.
-What does D N S do? | Turns website names into number addresses | Blocks all viruses | Draws pictures | Speeds up printing | It works like the internet's phone book.
-What does it mean to download a file? | Copy it to your device from the internet | Send it to the internet | Delete it | Rename it | Uploading is the opposite.
-# Staying safe online
-Which password is strongest? | A long random phrase | Your birthday | The word password | Your pet's name | Length and surprise make a password strong.
-What is phishing? | Tricking people into giving private information | A computer fishing game | Cleaning a hard drive | A way to speed up wifi | Never enter a password from a link you do not trust.
-What is two-factor authentication? | A second proof of who you are | Typing a password twice | Two people sharing an account | Two computers linked together | It might be a code on your phone.
-What is malware? | Harmful software | Old hardware | A slow website | An email list | Viruses and spyware are kinds of malware.
-What does ransomware do? | Locks files and demands money | Gives free software | Cleans viruses | Saves battery | Good backups are the best protection.
-What does encryption do? | Scrambles data so others cannot read it | Deletes data forever | Makes data bigger | Prints data | Only someone with the key can read it.
-Why should you install updates? | They fix security holes | They erase your files | They slow hackers' typing | They are required by school | Many attacks use holes that were already fixed.
-What does a firewall do? | Blocks unwanted network traffic | Stops real fires | Cools the computer | Stores passwords | It can be hardware or software.
-A caller says your computer has a virus and asks for remote control. What should you do? | Hang up | Give them the password | Pay with gift cards | Install their program | Real companies do not call you like that.
-What does a password manager do? | Stores passwords safely | Guesses other people's passwords | Removes all passwords | Prints passwords on paper | You only need to remember one strong password.
-# Accessible technology
-What does a screen reader do? | Speaks or brailles what is on the screen | Makes the screen brighter | Takes pictures of the screen | Cleans the screen | Linda, Orca, N V D A and Jaws are examples.
-Which screen reader is built into iPhones? | VoiceOver | TalkBack | Narrator | Orca | Android phones use TalkBack.
-What is a refreshable braille display? | A device with moving braille dots | A printed braille book | A braille label | A large print screen | The pins rise and fall to show the text.
-What is alt text? | A written description of a picture | A second password | Very small print | A backup keyboard | Screen readers speak it to blind users.
-What does speech-to-text do? | Turns spoken words into writing | Reads writing aloud | Translates pictures | Records music | It is also called dictation.
-What does O C R do? | Turns pictures of text into real text | Makes sound louder | Corrects color | Opens a car | The letters stand for optical character recognition.
-What do captions help with? | Following speech in a video without hearing it | Seeing colors | Typing faster | Saving battery | They help many other people too.
-Which standard guides web accessibility? | W C A G | H D M I | J P E G | U S B | It stands for Web Content Accessibility Guidelines.
-Which key usually moves to the next control? | Tab | Caps Lock | Insert | Print Screen | Shift and Tab together move back.
-What does high contrast help with? | Seeing text more easily | Hearing speech | Typing braille | Faster downloads | White on black is one example.
-# Coding and inventions
-What is an algorithm? | A set of steps to solve a problem | A type of computer | A musical beat | A broken program | A recipe is a bit like an algorithm.
-What is a bug in a program? | A mistake | A hidden prize | A password | A picture | Finding and fixing bugs is called debugging.
-What is a variable in code? | A named place to store a value | A type of keyboard | A finished program | An error message | Its value can change.
-What does a loop do? | Repeats instructions | Ends the program | Draws a circle | Saves a file | It saves you from writing the same code again.
-What does an if statement do? | Makes a decision | Repeats forever | Adds two numbers | Prints a page | Code runs only when the condition is true.
-Which of these is a programming language? | Python | Cobra Mail | Firefox | Bluetooth | This app's Linux version is written in Python.
-Who is often called the first computer programmer? | Ada Lovelace | Grace Hopper | Marie Curie | Katherine Johnson | She wrote notes on a computing machine in the 1840s.
-What is open source software? | Software whose code anyone may study and share | Software with no password | Software that is always broken | Software used outdoors | Linux is a famous example.
-Who is credited with the first patent for the telephone? | Alexander Graham Bell | Thomas Edison | Nikola Tesla | Samuel Morse | It was granted in 1876.
-What does A I stand for? | Artificial intelligence | Automatic internet | Advanced input | Audio interface | It can make mistakes, so check important facts.
+@ technology | Technology | _Technology | College computer science: algorithms, systems, networks, security, data, A I and accessibility
+# Algorithms and data structures
+What is the worst-case time of binary search on a sorted array? | O of log n | O of n | O of n log n | O of 1 | Each step halves what remains.
+What is quicksort's worst-case time? | O of n squared | O of n log n | O of n | O of log n | Good pivots give n log n on average.
+Which structure is last in, first out? | Stack | Queue | Heap | Tree | Function calls use a stack.
+What is the average time to look up a key in a good hash table? | O of 1 | O of log n | O of n | O of n squared | Collisions can make the worst case O of n.
+Which search uses a queue and finds shortest paths in unweighted graphs? | Breadth-first search | Depth-first search | Binary search | Hill climbing | Depth-first search uses a stack or recursion.
+Dijkstra's algorithm may fail if a graph has what? | Negative edge weights | Cycles | Many nodes | Undirected edges | Bellman-Ford handles negative weights.
+Dynamic programming needs optimal substructure and what? | Overlapping subproblems | Sorted input | Random choices | Parallel processors | Storing results avoids repeated work.
+An in-order traversal of a binary search tree visits keys how? | In sorted order | By level | In random order | Root first | Pre-order visits the root first.
+If P equals N P, then what is true? | Every problem whose answer is quickly checked is quickly solved | All problems are unsolvable | No problem has an efficient solution | Encryption is unbreakable | Most experts believe P does not equal N P.
+Turing proved which problem undecidable? | The halting problem | Sorting | Primality testing | Shortest path | No program can decide it for every program and input.
+# Computer systems
+What is 1011 in binary as a decimal number? | 11 | 9 | 13 | 22 | 8 plus 2 plus 1 is 11.
+What is hexadecimal F F in decimal? | 255 | 256 | 155 | 240 | 15 times 16, plus 15.
+In two's complement, what range does a signed 8-bit integer hold? | Negative 128 to 127 | Negative 127 to 128 | 0 to 255 | Negative 255 to 255 | There is one more negative value than positive.
+Which memory is fastest? | C P U registers | L2 cache | Main memory | Solid-state disk | Each level away is larger and slower.
+What is virtual memory? | An abstraction giving each process its own address space | Memory stored in the cloud | Memory for video games | A faster cache | Page tables map virtual to physical addresses.
+Two processes each wait for a lock held by the other. What is this? | Deadlock | Starvation | Thrashing | A page fault | Ordering the locks is one way to prevent it.
+A result that depends on thread timing is called what? | A race condition | A memory leak | A stack overflow | A syntax error | Mutexes can protect the shared data.
+How do threads in one process differ from separate processes? | They share memory | They cannot run in parallel | They have separate address spaces | They need separate computers | Sharing is fast but needs synchronization.
+What does a compiler's lexer produce? | Tokens | Machine code | A syntax tree | An executable | The parser turns tokens into a tree.
+What does Amdahl's law limit? | Speedup from parallelism | Transistor count | Network speed | Memory size | The serial part caps the gain.
+# Networks and databases
+Which protocol gives reliable, ordered delivery? | T C P | U D P | I P | Ethernet | U D P is faster but makes no promises.
+Which steps open a T C P connection? | SYN, SYN-ACK, ACK | ACK, FIN, ACK | GET, POST, OK | HELLO, KEY, DONE | It is called the three-way handshake.
+How long is an I P v 6 address? | 128 bits | 32 bits | 64 bits | 48 bits | I P v 4 addresses have 32 bits.
+What does H T T P status 404 mean? | Not found | Server error | Moved permanently | Unauthorized | Codes in the 500s are server errors.
+Which protocol maps I P addresses to hardware addresses on a local network? | A R P | D N S | D H C P | B G P | B G P routes between large networks.
+What does the C in A C I D stand for? | Consistency | Concurrency | Caching | Commitment | The others are atomicity, isolation and durability.
+A foreign key does what? | References a key in another table | Encrypts a row | Sorts a column | Speeds up printing | It enforces referential integrity.
+Which S Q L join keeps all rows from the first table? | Left join | Inner join | Cross join | Natural join | Missing matches appear as null.
+Third normal form removes what? | Transitive dependencies on the key | All null values | All indexes | Foreign keys | Second normal form removes partial dependencies.
+During a network partition, the C A P theorem forces a choice between consistency and what? | Availability | Atomicity | Performance | Privacy | Partition tolerance is the P.
+# Security and accessibility
+Public-key encryption to Alice uses which key to encrypt? | Alice's public key | Alice's private key | The sender's private key | A shared password | Only her private key can decrypt it.
+A digital signature is created with what? | The signer's private key | The signer's public key | The reader's public key | A hash only | Anyone can check it with the public key.
+Why are passwords salted before hashing? | To defeat precomputed tables | To make them shorter | To allow decryption | To speed up login | Equal passwords then get different hashes.
+What best prevents S Q L injection? | Parameterized queries | Longer passwords | A faster server | Hiding the U R L | Input is then never treated as code.
+Cross-site scripting lets attackers do what? | Run scripts in victims' browsers | Read server memory directly | Cut network cables | Guess encryption keys | Escaping output and a content security policy help.
+Writing past the end of an array to overwrite memory is what? | A buffer overflow | Phishing | Spoofing | A side channel | Languages such as Rust help prevent it.
+The principle of least privilege says what? | Give only the access needed | Trust internal users fully | Share admin accounts | Encrypt nothing local | It limits damage from mistakes and break-ins.
+The four W C A G principles are perceivable, operable, understandable and what? | Robust | Responsive | Readable | Reversible | Their first letters spell POUR.
+What contrast ratio does W C A G level A A require for normal text? | 4.5 to 1 | 3 to 1 | 7 to 1 | 2 to 1 | Large text needs 3 to 1, and level A A A needs 7 to 1.
+The first rule of A R I A says to do what? | Use native H T M L elements when possible | Add a role to every element | Hide all images | Avoid headings | A real button already has keyboard support and a role.
+# Software, data and A I
+Which Git command combines another branch's history into yours? | git merge | git init | git stash | git blame | Rebase instead replays commits on a new base.
+Which object-oriented idea lets one interface have many implementations? | Polymorphism | Encapsulation | Recursion | Compilation | Encapsulation hides internal state.
+What does unit testing check? | Small pieces of code in isolation | The whole system with users | Network hardware | Project budgets | Integration testing checks parts working together.
+The GNU G P L is called copyleft because derived works that are distributed must be what? | Under the same license | Free of charge | Closed source | Registered | M I T is a permissive license instead.
+Which learning uses labeled examples? | Supervised learning | Unsupervised learning | Reinforcement learning | Clustering | Clustering is unsupervised.
+A model that does well on training data but poorly on new data is what? | Overfitting | Underfitting | Converging | Normalizing | Regularization and more data can help.
+Precision is true positives divided by what? | All predicted positives | All actual positives | All examples | True negatives | Dividing by actual positives gives recall.
+What does backpropagation compute? | Gradients of the loss | New training data | The best network shape | Random weights | It applies the chain rule layer by layer.
+Which architecture, introduced in Attention Is All You Need, underlies modern language models? | Transformer | Perceptron | Decision tree | Convolutional network | The paper was published in 2017.
+What is an A I hallucination? | A confident but false output | A hardware fault | A dream state | A hidden watermark | Always check important claims with reliable sources.

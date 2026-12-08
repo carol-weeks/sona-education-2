@@ -1,56 +1,56 @@
-@ homeec | Home Economics | Home _Economics | Cooking, food safety, nutrition, sewing, cleaning and home life
-# Cooking basics
-How many teaspoons are in one tablespoon? | 3 | 2 | 4 | 5 | Knowing this helps you double or halve a recipe.
-How many cups are in one quart? | 4 | 2 | 6 | 8 | There are four quarts in a gallon.
-How many tablespoons are in one cup? | 16 | 8 | 12 | 20 | So half a cup is 8 tablespoons.
-What does simmer mean? | Cook in liquid just below boiling | Fry in deep oil | Bake at high heat | Freeze quickly | Small bubbles rise gently.
-What does saute mean? | Cook quickly in a little fat | Boil in water | Roast over a fire | Soak overnight | The word comes from the French for jump.
-What does mince mean? | Cut into very tiny pieces | Cut in half | Peel the skin | Cook slowly | Garlic is often minced.
-What does it mean to preheat the oven? | Heat it before putting food in | Clean it first | Leave the door open | Turn it off early | Baked goods rise better in a hot oven.
-Which ingredient makes yeast bread rise? | Gas made by the yeast | Salt | Butter | Cold water | The yeast feeds on sugars and gives off carbon dioxide.
-What does it mean to knead dough? | Press and fold it with your hands | Cut it into strips | Roll it in sugar | Freeze it | Kneading develops gluten, which makes bread stretchy.
-What should you do before you start cooking a recipe? | Read it all the way through | Taste the raw meat | Skip to the last step | Turn on every burner | Then gather your ingredients and tools.
-# Food and kitchen safety
-How long should you wash your hands? | At least 20 seconds | 5 seconds | 2 seconds | 10 minutes | Use soap, and wash before and after handling food.
-What is the safe inside temperature for chicken? | 165 degrees Fahrenheit | 100 degrees Fahrenheit | 120 degrees Fahrenheit | 140 degrees Fahrenheit | A talking thermometer makes this easy to check without sight.
-What is the danger zone for food? | 40 to 140 degrees Fahrenheit | 0 to 32 degrees Fahrenheit | 165 to 212 degrees Fahrenheit | Below 0 degrees Fahrenheit | Bacteria grow quickly in that range.
-How long may perishable food sit out at normal room temperature? | Up to 2 hours | Up to 6 hours | Up to 12 hours | All day | In heat above 90 degrees, the limit is one hour.
-What is cross-contamination? | Germs spreading from one food to another | Mixing two spices | Burning food | Using two ovens | Use separate cutting boards for raw meat and vegetables.
-Where is the best place to thaw frozen meat? | In the refrigerator | On the counter | In the sun | Near the stove | Cold water or a microwave also work if you cook it right away.
-What should you do about a small grease fire in a pan? | Cover it with a lid and turn off the heat | Throw water on it | Carry it outside | Fan it with a towel | Water makes grease fires spread. If it grows, get out and call 911.
-Which way should pot handles point? | Toward the back or center of the stove | Over the edge | Toward the floor | Over another lit burner | Then nobody bumps them or pulls them down.
-What is the safest way for a blind cook to check burner position? | Center the pan before turning on the heat | Touch the hot burner | Guess by the smell | Pour water on it | Raised dots on the dials help too.
-What should you do first for a minor burn? | Cool it under cool running water | Put butter on it | Put ice on it | Pop any blisters | Get medical help for large or deep burns.
-# Nutrition
-Which nutrient mainly builds and repairs the body? | Protein | Sugar | Fiber | Water | Beans, eggs, fish and meat have protein.
-Which nutrient is the body's main quick energy source? | Carbohydrates | Protein | Vitamins | Minerals | Bread, fruit and rice contain carbohydrates.
-Which mineral builds strong bones? | Calcium | Sodium | Iodine | Copper | Milk, yogurt and leafy greens contain calcium.
-Which vitamin can skin make in sunlight? | Vitamin D | Vitamin C | Vitamin A | Vitamin K | It helps the body use calcium.
-Which vitamin are oranges famous for? | Vitamin C | Vitamin D | Vitamin B 12 | Vitamin K | Too little of it causes scurvy.
-Which mineral helps blood carry oxygen? | Iron | Calcium | Fluoride | Zinc | Meat, beans and spinach contain iron.
-According to MyPlate, how much of your plate should be fruits and vegetables? | Half | One tenth | None | All of it | The rest is grains and protein, with some dairy.
-What does fiber help with? | Digestion | Eyesight | Hair color | Hearing | Whole grains, beans, fruits and vegetables have fiber.
-What does a food label list first under ingredients? | The ingredient with the most weight | The cheapest ingredient | The ingredient that starts with A | The healthiest ingredient | Ingredients go from most to least.
-What should people with high blood pressure usually limit? | Sodium | Water | Fiber | Potassium | Sodium is found in salt.
-# Sewing, laundry and cleaning
-What tool pulls thread through a needle's eye? | A needle threader | A thimble | A bobbin | A seam ripper | Self-threading needles are handy for blind sewers.
-What does a thimble protect? | Your finger | The fabric | The scissors | The thread | It helps you push the needle.
-What does a seam ripper do? | Removes stitches | Measures cloth | Irons seams | Winds thread | Its tiny hook cuts the threads.
-What is a hem? | A folded and sewn edge | A button hole | A type of cotton | A pocket | It keeps fabric from fraying.
-What is a bobbin? | A small spool for a sewing machine's lower thread | A type of scissors | A pin holder | A pattern piece | The machine joins it with the top thread.
-Why sort laundry by color? | Dark dyes can stain light clothes | Dark clothes weigh more | Colors dry faster alone | Washers cannot hold whites | A blind person can use a color detector or labels.
-Which water temperature helps prevent shrinking wool? | Cold | Hot | Boiling | Warm, then hot | Heat and rubbing make wool shrink.
-Why clean the dryer lint trap? | Lint can start a fire | It makes clothes whiter | It adds soap | It saves water | Clean it with every load.
-Which two cleaners should never be mixed? | Bleach and ammonia | Soap and water | Vinegar and water | Baking soda and water | They make a poisonous gas.
-What is a good natural cleaner for mineral deposits? | Vinegar | Milk | Cooking oil | Sugar | Its acid dissolves them. Never mix it with bleach.
-# Home, family and shopping
-What is a unit price? | The cost per ounce, pound or item | The total of your bill | The sales tax | The store's profit | It helps you compare sizes.
-Which costs less per ounce? | 10 ounces for 2 dollars | 5 ounces for 2 dollars | 4 ounces for 2 dollars | 8 ounces for 2 dollars | Two dollars over 10 ounces is 20 cents per ounce.
-What does a use by date on fresh food tell you? | The last day recommended for best quality or safety | The day it was made | The day the store opened | The day you must buy it | Smell alone cannot prove that food is safe.
-What is meal planning? | Deciding ahead what to eat | Eating out every day | Cooking without recipes | Skipping breakfast | It saves time, money and food.
-How often should you test smoke alarms? | Every month | Every ten years | Only after a fire | Never | Replace the whole alarm after about ten years.
-What is the safest sleeping position for a baby? | On the back | On the stomach | On the side | Sitting up in a car seat at home | Use a firm, flat bed with no pillows or toys.
-What does an energy-saving L E D bulb do? | Uses less power than an old bulb | Uses more power | Needs no electricity | Burns hotter | It also lasts much longer.
-What should a family emergency kit include? | Water, food and a flashlight or radio | Only toys | Fresh meat | Paint and brushes | Plan for at least three days, and add medicines.
-Which is a good way to settle a family disagreement? | Listen and take turns speaking | Shout louder | Slam the door | Keep it secret forever | Saying I feel, instead of you always, can help.
-Where should medicines and cleaners be kept in a home with children? | Locked up and out of reach | Under the sink, unlocked | On the kitchen table | In a purse on the floor | The poison help line is 1-800-222-1222.
+@ homeec | Home Economics | Home _Economics | College family and consumer sciences: nutrition, food science, textiles, family studies and consumer finance
+# Human nutrition
+How many calories does one gram of fat provide? | 9 | 4 | 7 | 5 | Carbohydrate and protein give 4, and alcohol gives 7.
+Which vitamins are fat soluble? | A, D, E and K | B and C | A, B, C and D | C, D and E | They are stored, so excess amounts can be toxic.
+How many amino acids are essential for adults? | 9 | 20 | 12 | 5 | The body cannot make them, so food must supply them.
+Why must high-dose folic acid be used with care in older adults? | It can mask vitamin B 12 deficiency | It blocks iron fully | It causes scurvy | It lowers blood sugar | Nerve damage may go on while the anemia improves.
+Which essential amino acid is usually most limited in cereal grains? | Lysine | Leucine | Valine | Tryptophan | Beans are rich in lysine and complement grains.
+What does the glycemic index rank? | How quickly foods raise blood glucose | Total calories | Vitamin content | Fat quality | Glycemic load also counts the portion size.
+Which improves absorption of nonheme iron? | Vitamin C | Calcium | Tea | Phytates | Tea, calcium and phytates reduce it.
+Which lipoprotein carries cholesterol from tissues back to the liver? | H D L | L D L | V L D L | Chylomicron | It is often called good cholesterol.
+What does the Recommended Dietary Allowance cover? | The needs of about 97 to 98 percent of healthy people | The needs of half of people | The maximum safe amount | The needs of the sick only | The estimated average requirement covers half.
+Severe deficiency of thiamin causes what? | Beriberi | Pellagra | Rickets | Goiter | Pellagra comes from too little niacin.
+# Food science and safety
+The browning of seared meat and bread crust is mainly which reaction? | Maillard reaction | Fermentation | Emulsification | Hydrolysis | It joins amino acids and reducing sugars.
+What does lecithin in egg yolk do in mayonnaise? | Emulsifies oil and water | Adds acid | Kills bacteria | Provides color only | It has water-loving and fat-loving ends.
+Starch thickening a sauce as it heats is called what? | Gelatinization | Caramelization | Denaturation | Retrogradation | Granules absorb water and swell. Retrogradation helps bread go stale.
+Which two proteins form gluten? | Gliadin and glutenin | Casein and whey | Albumin and globulin | Actin and myosin | Fat shortens gluten strands, giving tender pastry.
+Which food most favors botulism toxin? | Improperly canned low-acid food | Dry crackers | Fresh lemon juice | Frozen peas | Low-acid foods must be pressure canned.
+At or below what p H is food considered high acid for canning? | 4.6 | 7.0 | 5.8 | 6.5 | Clostridium botulinum does not grow there.
+What does H A C C P stand for? | Hazard analysis and critical control points | Health and clean cooking program | Home agency for consumer protection | Heat and cold cooking plan | It prevents hazards rather than only testing the finished food.
+Which germ can grow at refrigerator temperatures and endanger pregnancy? | Listeria | Staphylococcus aureus | Clostridium perfringens | Vibrio | Deli meats and soft raw-milk cheeses are risks.
+Cooked food must cool from 135 to 70 degrees Fahrenheit within how long under the Food Code? | 2 hours | 4 hours | 6 hours | 8 hours | It must then reach 41 degrees within 6 hours in total.
+Water activity measures what? | Water available for microbes and reactions | Total water weight | Water hardness | Boiling speed | Salt and sugar lower it and so preserve food.
+# Textiles, clothing and housing
+Which fiber is made of cellulose? | Cotton | Wool | Silk | Nylon | Wool and silk are protein fibers.
+Which weave gives denim its diagonal lines? | Twill | Plain | Satin | Basket | Satin has long floats that give shine.
+What is rayon? | A manufactured fiber from regenerated cellulose | A petroleum polyester | A type of silk | A mineral fiber | Viscose and lyocell belong to this family.
+In a burn test, wool smells like what? | Burning hair | Burning paper | Melting plastic | Vinegar | Cotton smells like paper. Burn tests need great care.
+Fabric cut on the bias lies at what angle to the grain? | 45 degrees | 90 degrees | 30 degrees | 180 degrees | Bias-cut cloth stretches and drapes.
+What does mercerizing do to cotton? | Adds luster and strength | Removes dye | Makes it waterproof | Turns it to wool | It uses sodium hydroxide.
+Who wrote the theory of conspicuous consumption, often applied to fashion? | Thorstein Veblen | Coco Chanel | Roland Barthes | Georg Simmel | Veblen's book was The Theory of the Leisure Class.
+What does an R-value measure in a house? | Resistance to heat flow | Roof strength | Room size | Radon level | A higher value insulates better.
+Which principle designs homes usable by all people? | Universal design | Feng shui | Minimalism | Brutalism | Lever handles and no-step entries are examples.
+A housing cost burden begins at what share of household income, by federal standards? | More than 30 percent | More than 10 percent | More than 50 percent | More than 75 percent | Above 50 percent is called a severe burden.
+# Family studies and human development
+Bronfenbrenner's ecological model calls the immediate setting what? | The microsystem | The mesosystem | The exosystem | The macrosystem | Links among immediate settings form the mesosystem.
+Family systems theory treats a family as what? | An interdependent whole | Separate individuals | An economic firm | A legal contract only | Change in one member affects all the others.
+John Gottman's four horsemen are criticism, contempt, defensiveness and what? | Stonewalling | Jealousy | Infidelity | Nagging | He found contempt the strongest predictor of divorce.
+Which parent behavior does a young child's language benefit from most? | Responsive back-and-forth talk | Background television | Silent supervision | Early drills with flash cards | Conversational turns predict language growth.
+What is the sandwich generation? | Adults caring for both children and parents | Teens who cook | Families eating out | Middle children | Many are in their forties or fifties.
+What does the A B C-X model explain? | Family stress and crisis | Alphabet learning | Budget categories | Marriage choice | Reuben Hill's terms are event, resources, perception and crisis.
+In the A C E study, what rose with more adverse childhood experiences? | Adult health problems | School grades | Height | Income | The relation was graded, though supportive adults can protect.
+What is parentification? | A child taking on adult caregiving roles | Learning to be a parent | Adopting a child | Grandparents moving in | It can be practical or emotional.
+Who are mandated reporters? | People legally required to report suspected abuse | All newspaper writers | Judges only | Neighbors by custom | Teachers and health workers are typical examples.
+Marriage between people similar in education or religion is called what? | Homogamy | Polygamy | Exogamy | Serial monogamy | Exogamy is marrying outside one's group.
+# Consumer and family finance
+By the rule of 72, money at 8 percent doubles in about how many years? | 9 | 8 | 12 | 18 | Divide 72 by the interest rate.
+Compared with the nominal rate, the annual percentage yield includes what? | Compounding | Taxes | Inflation | Fees paid by others | So it is higher whenever interest compounds more than yearly.
+If savings earn 3 percent and inflation is 5 percent, the real return is about what? | Negative 2 percent | 2 percent | 8 percent | 15 percent | Purchasing power falls.
+Which retirement account is funded with after-tax money and allows tax-free qualified withdrawals? | Roth I R A | Traditional I R A | Traditional 401 k | Pension | Traditional accounts are taxed when money is withdrawn.
+An A B L E account helps whom? | Eligible people with disabilities | College athletes | Retired teachers only | Small banks | Savings up to a limit do not count against S S I.
+What is an insurance deductible? | What you pay before coverage begins | The monthly price | The most the insurer pays | A discount | A higher deductible usually means a lower premium.
+Diversification reduces which risk? | Company-specific risk | Market-wide risk | Inflation | All risk | Systematic risk remains.
+Which law gives you free access to your credit reports and the right to dispute errors? | Fair Credit Reporting Act | Truth in Lending Act | Equal Credit Opportunity Act | Community Reinvestment Act | Truth in Lending requires clear loan costs.
+What does an amortized mortgage payment mostly go to at first? | Interest | Principal | Taxes | Insurance | On a long loan, the principal share grows over time.
+How does a federal subsidized student loan differ from an unsubsidized one? | The government pays the interest while you are in school | It never has to be repaid | It has no limit | It needs a cosigner | Subsidized loans are based on financial need.

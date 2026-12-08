@@ -1,56 +1,56 @@
-@ accounting | Accounting | _Accounting | Money records, budgets, taxes and business numbers
-# Accounting basics
-What is accounting? | Recording and reporting money activity | Printing money | Selling houses | Guarding a bank | It helps people make good decisions about money.
-What is the basic accounting equation? | Assets equal liabilities plus equity | Assets equal sales plus tax | Income equals assets plus rent | Equity equals assets plus liabilities | Both sides must always balance.
-What is an asset? | Something valuable that is owned | Money that is owed to others | A yearly fee | A type of tax | Cash, buildings and equipment are assets.
-What is a liability? | Something that is owed | Cash in the bank | A sale | A company car | A bank loan is a liability.
-What is owner's equity? | The owner's share after debts are subtracted | The total of all sales | The owner's salary | The monthly rent | It is assets minus liabilities.
-What is revenue? | Money earned from sales or services | Money owed on a loan | The cost of rent | The value of a building | It is often called the top line.
-What is an expense? | A cost of running the business | A payment from a customer | Money put in by the owner | A type of asset | Rent, wages and power bills are expenses.
-What is net income? | Revenue minus expenses | Assets minus cash | Revenue plus expenses | Loans plus interest | It is often called the bottom line.
-What is a loss? | When expenses are greater than revenue | When revenue is greater than expenses | When assets equal cash | When a loan is paid off | A business cannot lose money forever.
-A shop has assets of 900 dollars and liabilities of 400 dollars. What is its equity? | 500 dollars | 1,300 dollars | 400 dollars | 900 dollars | 900 minus 400 is 500.
-# Debits and credits
-In double-entry bookkeeping, how many sides does each transaction have? | At least two | Only one | None | Exactly five | Total debits must equal total credits.
-On which side of an account are debits recorded? | The left | The right | The top | The bottom | Credits are on the right.
-What does a debit do to an asset account? | Increases it | Decreases it | Closes it | Nothing | A credit decreases an asset.
-What does a credit do to a liability account? | Increases it | Decreases it | Deletes it | Nothing | A debit decreases a liability.
-What does a credit do to a revenue account? | Increases it | Decreases it | Closes it | Nothing | Sales are recorded as credits.
-Which account is normally increased with a debit? | Rent expense | Sales revenue | Accounts payable | Owner's capital | Expenses and assets normally have debit balances.
-Where are transactions first recorded? | In the journal | In the balance sheet | In the tax return | In the budget | The journal is sometimes called the book of original entry.
-What is the general ledger? | The collection of all accounts | A list of workers | A bank building | A company's logo | Journal entries are posted to it.
-What does a trial balance check? | That total debits equal total credits | That workers arrive on time | That prices are fair | That taxes are paid | It does not catch every kind of mistake.
-A shop buys 50 dollars of supplies with cash. Which account is credited? | Cash | Supplies | Sales | Loans | Cash goes down, so it is credited.
-# Financial statements
-Which statement lists assets, liabilities and equity? | The balance sheet | The income statement | The cash flow statement | The payroll report | It shows one moment in time.
-Which statement shows revenue and expenses? | The income statement | The balance sheet | The bank statement | The invoice | It is also called the profit and loss statement.
-Which statement shows money coming in and going out? | The cash flow statement | The balance sheet | The trial balance | The chart of accounts | It covers operating, investing and financing activities.
-What is accounts receivable? | Money customers owe the business | Money the business owes suppliers | Cash in a drawer | The owner's savings | It is an asset.
-What is accounts payable? | Money the business owes suppliers | Money customers owe the business | Wages paid last year | Cash in the bank | It is a liability.
-What is depreciation? | Spreading an asset's cost over its useful life | A rise in price | Paying a loan early | Hiring new staff | Trucks and machines depreciate. Land does not.
-What is inventory? | Goods a business has to sell | A list of customers | Money in the bank | The workers' hours | It is a current asset.
-What does gross profit equal? | Sales minus cost of goods sold | Sales plus cost of goods sold | Cash minus debts | Sales minus all taxes | Other expenses are subtracted afterwards.
-What does G A A P stand for? | Generally accepted accounting principles | Government audit and payment plan | Gross assets and profits | General annual account program | These are the standard rules in the United States.
-What is an audit? | A careful check of financial records | A loud speech | A type of loan | A sales event | An independent auditor gives an opinion on the statements.
-# Personal money
-What is a budget? | A plan for earning and spending | A record of past taxes | A bank loan | A credit card | It helps you spend less than you earn.
-What is gross pay? | Pay before anything is taken out | Pay after taxes | A yearly bonus | Pay for overtime only | Net pay, or take-home pay, is what is left.
-What is interest on a loan? | The cost of borrowing | The amount first borrowed | The bank's address | A late payment only | The amount first borrowed is the principal.
-What is simple interest for one year on 1,000 dollars at 5 percent? | 50 dollars | 5 dollars | 500 dollars | 105 dollars | Five percent of 1,000 is 50.
-What is compound interest? | Interest earned on interest as well | Interest paid only once | A fee for opening an account | Interest that never changes | It makes savings grow faster over time.
-What does a credit score measure? | How likely you are to repay debts | How much cash you carry | Your job title | Your math ability | Paying on time is the biggest help.
-What is an emergency fund? | Savings for unexpected costs | A government tax | A type of insurance company | Money for a vacation | Many experts suggest three to six months of expenses.
-What does it mean to reconcile a bank account? | Compare your records with the bank's | Close the account | Ask for a loan | Change the password | It helps you find mistakes and fraud.
-What is a need rather than a want? | Basic food | Concert tickets | A video game | A gold watch | Pay for needs first.
-You earn 2,000 dollars and spend 1,700 dollars. How much can you save? | 300 dollars | 370 dollars | 3,700 dollars | 200 dollars | 2,000 minus 1,700 is 300.
-# Taxes, payroll and business
-Which agency collects federal taxes in the United States? | The Internal Revenue Service | The Federal Reserve | The Supreme Court | The Post Office | It is usually called the I R S.
-Which form reports an employee's yearly wages and taxes? | Form W-2 | Form W-9 | Form I-9 | Form 1098 | Employers send it early in the new year.
-Which form does a new employee fill out to set tax withholding? | Form W-4 | Form W-2 | Form 1099 | Form 1040 | It tells the employer how much tax to hold back.
-What is Form 1040? | The individual income tax return | A job application | A bank deposit slip | A business license | Most people file it by mid-April.
-Which taxes does F I C A pay for? | Social Security and Medicare | Roads and bridges | Schools and libraries | National parks | Worker and employer each pay a share.
-What is a tax deduction? | An amount subtracted from taxable income | An extra tax | A late fee | A refund check | A tax credit instead lowers the tax itself.
-What is a sole proprietorship? | A business owned by one person | A business owned by the state | A charity | A company with many shareholders | The owner is personally responsible for its debts.
-What is a dividend? | Profit paid to shareholders | A loan to workers | A type of tax | A cost of goods | Not every company pays one.
-What does it mean to break even? | Revenue equals expenses | Revenue is double the expenses | The business closes | All loans are paid | There is neither profit nor loss.
-What does C P A stand for? | Certified public accountant | Central payment agency | Cash profit account | Company payroll assistant | They must pass a demanding exam.
+@ accounting | Accounting | _Accounting | College accounting: financial, managerial, finance, audit and tax
+# Financial accounting principles
+Under accrual accounting, when is revenue recognized? | When a performance obligation is satisfied | When cash is received | When the order is placed | When the invoice is paid | Accounting Standards Codification Topic 606 sets a five-step model.
+Cash received before a service is performed is recorded as what? | Unearned revenue | Sales revenue | Accounts receivable | Prepaid expense | It is a liability until the service is delivered.
+What does the matching principle require? | Recording expenses in the period of the related revenue | Matching cash to the bank statement | Equal debits and credits | Comparing two companies | It supports accruals such as bad debt expense.
+Which accounts are closed at the end of the period? | Revenues, expenses and dividends | Assets and liabilities | Cash and inventory | Common stock and land | Their balances go to retained earnings.
+Wages earned by staff but unpaid at year end require which entry? | Debit wages expense, credit wages payable | Debit cash, credit wages expense | Debit wages payable, credit cash | Debit prepaid wages, credit cash | This is an accrued expense.
+Accumulated depreciation is what kind of account? | Contra asset | Expense | Liability | Contra equity | It reduces the book value of the asset.
+Who sets United States accounting standards for private businesses and public companies? | F A S B | I A S B | G A S B | A I C P A | It is the Financial Accounting Standards Board. The I A S B issues I F R S.
+In a bank reconciliation, outstanding checks are handled how? | Subtracted from the bank balance | Added to the bank balance | Subtracted from the book balance | Added to the book balance | Deposits in transit are added to the bank balance.
+What does the faithful representation quality require? | Complete, neutral and error-free information | Conservative estimates only | Historical cost only | Audited data only | With relevance, it is a fundamental quality of useful information.
+Retained earnings began at 80,000 dollars, net income was 30,000 and dividends were 12,000. What is the ending balance? | 98,000 dollars | 110,000 dollars | 122,000 dollars | 62,000 dollars | 80,000 plus 30,000 minus 12,000 is 98,000.
+# Assets, inventory and liabilities
+When costs are rising, which inventory method gives the highest net income? | F I F O | L I F O | Weighted average | Specific identification always | Older, cheaper costs go to cost of goods sold.
+Which inventory method is banned under I F R S? | L I F O | F I F O | Weighted average | Specific identification | It remains allowed under United States G A A P.
+Beginning inventory is 20,000, purchases are 90,000 and ending inventory is 25,000. What is cost of goods sold? | 85,000 | 95,000 | 110,000 | 135,000 | 20,000 plus 90,000 minus 25,000 is 85,000.
+A 50,000 dollar machine has salvage of 5,000 and a nine-year life. What is yearly straight-line depreciation? | 5,000 dollars | 5,556 dollars | 4,500 dollars | 6,111 dollars | 45,000 divided by 9 is 5,000.
+Under the allowance method, writing off a bad account does what to total assets? | Leaves them unchanged | Decreases them | Increases them | Doubles the allowance | Receivables and the allowance fall by equal amounts.
+How is goodwill treated by public companies under United States G A A P? | Tested for impairment | Amortized over 40 years | Expensed at once | Revalued upward yearly | It arises only when a business is bought.
+A bond sells at a discount when the market rate is what? | Above the stated rate | Below the stated rate | Equal to the stated rate | Zero | Investors pay less to earn the higher market yield.
+When is a contingent loss accrued? | When it is probable and can be estimated | When it is remote | When it is only possible | After cash is paid | Reasonably possible losses are disclosed in notes.
+Most internally generated research and development costs under G A A P are treated how? | Expensed as incurred | Capitalized as goodwill | Deferred until sale | Added to inventory | I F R S allows some development costs to be capitalized.
+What is treasury stock? | A company's own shares it has bought back | Government bonds | Shares never issued | Preferred shares | It is shown as a reduction of equity.
+# Statement analysis and cash flow
+Under the indirect method, depreciation is treated how in operating cash flow? | Added back to net income | Subtracted from net income | Ignored | Shown under investing | It is a noncash expense.
+An increase in accounts receivable does what to operating cash flow? | Decreases it | Increases it | Has no effect | Moves it to financing | Sales were recorded that have not yet been collected.
+Under United States G A A P, dividends paid appear in which section? | Financing | Investing | Operating | Noncash | Interest paid appears in operating.
+Current assets are 120,000 and current liabilities are 80,000. What is the current ratio? | 1.5 | 0.67 | 2.0 | 1.2 | Divide current assets by current liabilities.
+Which item is excluded from the quick ratio? | Inventory | Cash | Receivables | Marketable securities | Inventory is less quickly turned into cash.
+DuPont analysis splits return on equity into margin, turnover and what? | Financial leverage | Liquidity | Dividend yield | Market share | The leverage factor is assets divided by equity.
+What does the price-earnings ratio compare? | Share price with earnings per share | Profit with assets | Price with book value | Dividends with price | It shows what investors pay for a dollar of earnings.
+Net income is 500,000, preferred dividends are 50,000 and there are 100,000 common shares. What is basic earnings per share? | 4.50 dollars | 5.00 dollars | 5.50 dollars | 4.00 dollars | 450,000 divided by 100,000 is 4.50.
+Vertical analysis of an income statement expresses items as a percent of what? | Net sales | Total assets | Last year's amount | Net income | Horizontal analysis compares across years.
+What does times interest earned measure? | Ability to cover interest from operating income | Number of interest payments yearly | Growth of debt | Return on bonds | It is operating income divided by interest expense.
+# Managerial accounting and finance
+Contribution margin equals sales minus what? | Variable costs | Fixed costs | Cost of goods sold | All expenses | It goes first to cover fixed costs, then to profit.
+Fixed costs are 60,000. Price is 25 and variable cost is 15 per unit. What is break-even volume? | 6,000 units | 4,000 units | 2,400 units | 1,500 units | 60,000 divided by a margin of 10 is 6,000.
+Which cost is irrelevant to a decision? | A sunk cost | An avoidable cost | An opportunity cost | An incremental cost | It has been spent and cannot be changed.
+Under absorption costing, which cost is included in inventory but not under variable costing? | Fixed manufacturing overhead | Direct materials | Direct labor | Sales commissions | So building up inventory raises absorption income.
+Activity-based costing assigns overhead by what? | Cost drivers for each activity | Direct labor hours only | Sales revenue | Units sold | It helps when products use resources differently.
+An unfavorable materials price variance means what? | Actual price exceeded the standard price | Too much material was used | Labor was inefficient | Sales were too low | Usage is measured by the quantity variance.
+What is the present value of 1,100 dollars due in one year at 10 percent? | 1,000 dollars | 990 dollars | 1,210 dollars | 1,090 dollars | 1,100 divided by 1.10 is 1,000.
+A project should be accepted when net present value is what? | Positive | Negative | Equal to cost | Below the payback period | It then adds value beyond the required return.
+The internal rate of return is the discount rate that makes what zero? | Net present value | Payback | Accounting income | Depreciation | Mutually exclusive projects are better ranked by net present value.
+In the capital asset pricing model, beta measures what? | Systematic risk | Total risk | Default risk | Liquidity risk | A beta of one moves with the market.
+# Auditing, tax and ethics
+Which law created the P C A O B after the Enron scandal? | Sarbanes-Oxley Act | Dodd-Frank Act | Glass-Steagall Act | Securities Act of 1933 | It was passed in 2002.
+Which audit opinion says statements are fairly presented? | Unmodified | Adverse | Qualified | Disclaimer | For public companies the term is unqualified.
+Audit risk is inherent risk times control risk times what? | Detection risk | Business risk | Market risk | Sampling size | Auditors lower detection risk by testing more.
+The fraud triangle consists of pressure, rationalization and what? | Opportunity | Collusion | Greed | Ignorance | Good internal controls reduce opportunity.
+Segregation of duties separates authorization, recording and what? | Custody of assets | Hiring | Marketing | Tax filing | It stops one person from both committing and hiding fraud.
+Tracing from source documents to the ledger mainly tests which assertion? | Completeness | Existence | Valuation | Presentation | Vouching from the ledger back to documents tests occurrence or existence.
+In a progressive tax, the marginal rate applies to what? | The next dollar of taxable income | All income | Only capital gains | Income before deductions | The average rate is lower than the top marginal rate.
+Which is better for a taxpayer in the 22 percent bracket? | A 1,000 dollar credit | A 1,000 dollar deduction | A 2,000 dollar deduction | A 3,000 dollar deduction | The largest deduction listed saves only 660 dollars.
+A deferred tax liability commonly arises when tax depreciation is what? | Faster than book depreciation | Slower than book depreciation | Equal to book depreciation | Not allowed | Tax is delayed, so more will be owed later.
+Which entity is normally taxed on its income, with owners taxed again on dividends? | C corporation | S corporation | Partnership | Sole proprietorship | The others are generally pass-through entities.

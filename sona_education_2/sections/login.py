@@ -77,7 +77,7 @@ class LoginSection(PageSection):
         self.view = "chooser"
         store = self.ctx.store
         self.clear()
-        intro = ("Welcome to Sona Education 2. Sign in so your progress and "
+        intro = ("Welcome to Sona Education 2, with college level quizzes. Sign in so your progress and "
                  "settings are saved.")
         if store.users:
             intro += " Choose your profile."

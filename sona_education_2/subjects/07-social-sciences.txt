@@ -1,56 +1,56 @@
-@ social | Social Sciences | _Social Sciences | Society, cultures, places, economies and government
-# Sociology
-What does sociology study? | Human society and groups | Rocks and minerals | The human skeleton | Stars and planets | It looks at families, cities, schools and more.
-What is socialization? | Learning the ways of one's society | Going to parties only | Government ownership | Moving to a new city | Family, school, friends and media all take part.
-What is a social norm? | An expected way of behaving | A written law only | A kind of tax | A family name | Waiting in line is a norm.
-What is a stereotype? | An oversimplified belief about a group | A music player | A true fact about everyone | A type of survey | Stereotypes ignore how different individuals are.
-What is discrimination? | Unfair treatment of a group | A helpful law | A type of census | Equal treatment | Prejudice is the unfair attitude, and discrimination is the action.
-What is a nuclear family? | Parents and their children | Many generations in one home | A family of scientists | A group of friends | An extended family includes other relatives.
-What is social mobility? | Moving up or down in social class | Owning a car | Taking a vacation | Using a phone | Education can help people move up.
-Who wrote The Souls of Black Folk? | W. E. B. Du Bois | Karl Marx | Max Weber | Emile Durkheim | Du Bois was a founder of American sociology.
-What does the social model of disability say? | Barriers in society disable people | Disability is always an illness | Only doctors can help | Disability is very rare | Inaccessible buildings and websites are examples of barriers.
-What is urbanization? | The growth of cities | The growth of farms | The death of a language | A change in climate | More than half of the world's people live in urban areas.
-# Cultures and anthropology
-What does anthropology study? | Humans and their cultures | Insects | Ancient oceans | Money only | The name comes from Greek words for human and study.
-What is culture? | A group's shared way of life | Only paintings and music | A type of weather | A country's border | It includes language, beliefs, food and customs.
-What does an archaeologist study? | Past people through the things they left | Weather patterns | Living languages only | Modern elections | Tools, pots and bones are clues.
-What is an artifact? | An object made by people | A natural rock | A living plant | A fossil bone | A clay pot or stone tool is an artifact.
-What is ethnocentrism? | Judging other cultures by your own | Loving all foods | Studying maps | Learning two languages | Cultural relativism tries to understand each culture on its own terms.
-What is cultural diffusion? | The spread of ideas between cultures | The end of a culture | A type of dance | A law about trade | Pizza and yoga spread around the world this way.
-What is an oral tradition? | Stories passed on by speaking | A dentist's rule | A written law | A silent ceremony | Many cultures kept their history this way.
-Which field studies how language works? | Linguistics | Geology | Economics | Botany | Sign languages are full languages studied by linguists too.
-What is ethnography? | Studying a people by living among them | Drawing maps of mountains | Counting votes | Measuring skulls | The researcher joins in daily life and takes notes.
-On which continent did modern humans first appear? | Africa | Europe | Asia | South America | The oldest known fossils are about 300,000 years old.
-# Geography
-What is the largest ocean? | The Pacific | The Atlantic | The Indian | The Arctic | It covers nearly a third of Earth.
-Which continent has the most people? | Asia | Africa | Europe | North America | It has well over half of the world's people.
-What imaginary line lies halfway between the poles? | The equator | The prime meridian | The Arctic Circle | The date line | It is at zero degrees latitude.
-What do lines of longitude measure? | Distance east or west | Distance north or south | Height above the sea | Temperature | They start at the prime meridian in Greenwich, England.
-Which is the largest country by area? | Russia | Canada | China | Brazil | It spans eleven time zones.
-Which is the tallest mountain above sea level? | Mount Everest | Kilimanjaro | Denali | Mont Blanc | It is in the Himalayas.
-Which desert is the largest hot desert? | The Sahara | The Mojave | The Gobi | The Kalahari | It stretches across North Africa.
-What is land surrounded by water on three sides? | A peninsula | An island | A valley | A plateau | Florida is an example.
-What is the capital of Canada? | Ottawa | Toronto | Montreal | Vancouver | Ottawa is in the province of Ontario.
-What is a push factor in migration? | A reason to leave a place | A reason to come to a place | A type of train | A border guard | War or lack of jobs can push people to leave.
+@ social | Social Sciences | _Social Sciences | College sociology, anthropology, geography, economics and political science
+# Sociological theory
+Durkheim's term for a breakdown of social norms is what? | Anomie | Alienation | Anarchy | Apathy | He used it in his study Suicide, from 1897.
+Max Weber linked the spirit of capitalism to what? | The Protestant ethic | Colonial trade | The class struggle | The printing press | He stressed Calvinist ideas of calling and worldly discipline.
+In Marx's theory, what is surplus value? | Value workers create beyond their wages | Extra goods left unsold | Government tax revenue | Rent paid to landlords | Capitalists take it as profit.
+C. Wright Mills's sociological imagination connects what? | Personal troubles and public issues | Dreams and waking life | Religion and science | Rural and urban life | One person's lost job is a trouble, and mass unemployment is an issue.
+Erving Goffman compared social life to what? | Theater | A machine | A living organism | A market | His approach is called dramaturgy. He also wrote Stigma.
+What is Bourdieu's cultural capital? | Knowledge and tastes that bring advantage | Money invested in museums | A nation's capital city | A network of friends | Schools often reward the capital of dominant classes.
+Who coined the term intersectionality? | Kimberle Crenshaw | Judith Butler | bell hooks | Dorothy Smith | Crenshaw used it in 1989 about race and sex discrimination.
+Robert Merton's unintended results of an institution are called what? | Latent functions | Manifest functions | Role strains | Reference groups | Manifest functions are the intended ones.
+Arlie Hochschild's term for managing feelings as part of a job is what? | Emotional labor | Role distance | Impression work | Affective capital | She studied flight attendants.
+Labeling theory holds that deviance is what? | Created by social reaction | Inherited | A lack of intelligence | A rational choice | Howard Becker's Outsiders is a key text.
+# Anthropology
+Who developed historical particularism and fought racial science? | Franz Boas | Lewis Henry Morgan | E. B. Tylor | Claude Levi-Strauss | Boas taught Margaret Mead and Zora Neale Hurston.
+Malinowski's fieldwork described which exchange system in the Trobriand Islands? | The kula ring | The potlatch | The bride price | The silent trade | Shell necklaces and armbands circulate in opposite directions.
+Marcel Mauss argued that gifts create what? | Obligations to give, receive and return | Pure generosity | Market prices | Social equality | His essay The Gift appeared in 1925.
+Clifford Geertz's term for interpreting layers of meaning is what? | Thick description | Deep grammar | Grand theory | Cultural ecology | His example distinguished a wink from a twitch.
+An emic account describes culture from which view? | That of insiders | That of the outside observer | That of the state | That of archaeologists | An etic account uses the outside analyst's categories.
+What is the Sapir-Whorf hypothesis about? | Language shaping thought | Trade shaping war | Diet shaping culture | Climate shaping religion | Strong versions are rejected, while weaker ones have support.
+In a matrilineal society, descent is traced through whom? | Mothers | Fathers | Both parents equally | The eldest sibling | Matrilineal does not mean ruled by women.
+What is the middle phase of a rite of passage called? | Liminal | Terminal | Incorporative | Secular | Van Gennep described it, and Victor Turner developed the idea.
+Radiocarbon dating is useful up to about what age? | 50,000 years | 5,000 years | 1 million years | 4 billion years | Carbon 14 has a half-life of about 5,730 years.
+Which species does the fossil called Lucy represent? | Australopithecus afarensis | Homo habilis | Homo erectus | Paranthropus boisei | She lived about 3.2 million years ago in Ethiopia.
+# Human geography and population
+The demographic transition model begins with what? | High birth and death rates | Low birth and death rates | High birth and low death rates | Low birth and high death rates | Death rates fall first, followed by birth rates.
+About what total fertility rate is replacement level in low-mortality countries? | 2.1 | 1.0 | 3.5 | 1.5 | It is slightly above two because some children do not survive.
+Thomas Malthus warned that population grows how compared with food? | Faster | Slower | At the same rate | Unpredictably | He thought food grew arithmetically and population geometrically.
+Wallerstein's world-systems theory divides countries into core, periphery and what? | Semi-periphery | Hinterland | Third estate | Buffer zone | It stresses unequal exchange in a global economy.
+Von Thunen's model explains what? | Agricultural land use around a market | The size of cities | Migration flows | Industrial wages | Transport cost and perishability set the rings.
+Christaller's central place theory explains what? | The spacing and size of settlements | The shape of rivers | Voting patterns | The spread of disease | It predicts a hexagonal pattern of market areas.
+What is gerrymandering? | Drawing districts for political advantage | Moving a capital | Merging two states | Counting votes twice | Two methods are called packing and cracking.
+What distorts area on a Mercator map? | Size grows toward the poles | Size shrinks toward the poles | Everything at the equator is enlarged | Nothing is distorted | Greenland looks far too large, but compass bearings are straight.
+A nation without its own state is illustrated by whom? | The Kurds | The Japanese | The Icelanders | The Portuguese | Kurds live across Turkey, Iraq, Iran and Syria.
+Redlining in the United States was what? | Denying loans by neighborhood race | Marking flood zones | Limiting building height | Taxing imports | The federal home loan maps of the 1930s graded areas.
 # Economics
-What does economics study? | How people use limited resources | How stars form | How plants grow | How bones heal | Scarcity means we must make choices.
-What usually happens to price when demand rises and supply stays the same? | It rises | It falls | It stays the same | It becomes zero | More buyers compete for the same goods.
-What is opportunity cost? | The best thing you give up by choosing | The price on the tag | A government fee | The cost of shipping | An hour of play may cost you an hour of study.
-What is inflation? | A general rise in prices | A fall in all prices | A rise in jobs | A type of bank | Each dollar buys less than before.
-What does G D P stand for? | Gross domestic product | General debt payment | Government data plan | Global demand price | It measures the value of goods and services a country makes.
-What is a monopoly? | One seller controls a market | Many sellers compete | Two people trade goods | A tax on imports | Antitrust laws try to prevent abuse of monopoly power.
-What is a tariff? | A tax on imported goods | A tax on income | A gift to exporters | A price cut | It makes foreign goods cost more.
-Who wrote The Wealth of Nations in 1776? | Adam Smith | Karl Marx | John Maynard Keynes | Thomas Jefferson | He described the invisible hand of the market.
-What is the central bank of the United States? | The Federal Reserve | The Treasury Department | Bank of America | The World Bank | It helps manage interest rates and the money supply.
-What is a recession? | A period when the economy shrinks | A long school break | A rapid rise in wages | A new currency | Jobs are often lost during one.
-# Government and civics
-What is a democracy? | Government by the people | Rule by one king | Rule by the army | No government at all | People vote directly or choose representatives.
-What is a monarchy? | Rule by a king or queen | Rule by judges | Rule by voters only | Rule by priests | In a constitutional monarchy, the ruler's power is limited.
-What is a dictatorship? | Rule by one person with total power | Rule by all citizens | Rule by two elected houses | Rule by a jury | Citizens usually have few rights there.
-What are the two houses of Congress? | The Senate and the House of Representatives | The Cabinet and the Court | The White House and the Senate | The Army and the Navy | Both must pass a bill before it goes to the president.
-How many senators does each state have? | Two | One | Four | It depends on population | There are 100 senators in all.
-How long is one term for a United States president? | Four years | Two years | Six years | Eight years | A person can be elected president only twice.
-What body formally elects the president? | The Electoral College | The Supreme Court | The Senate | The governors | It has 538 electors, and 270 are needed to win.
-What happens if the president vetoes a bill? | Congress may override with a two-thirds vote | The bill becomes law at once | The court votes on it | It goes to the states | Both houses need two thirds.
-What is the purpose of the census? | To count the population | To elect a mayor | To collect taxes | To draft soldiers | It takes place every ten years.
-Where is the headquarters of the United Nations? | New York City | Geneva | Paris | Washington | It was founded in 1945 to help keep peace.
+Price elasticity of demand is 2 in absolute value. A price rise does what to total revenue? | Lowers it | Raises it | Leaves it unchanged | Doubles it | Demand is elastic, so quantity falls by a larger percent.
+A firm maximizes profit where marginal revenue equals what? | Marginal cost | Average cost | Price in every market | Fixed cost | In perfect competition, price also equals marginal revenue.
+Comparative advantage rests on lower what? | Opportunity cost | Absolute cost | Labor cost | Fixed cost | David Ricardo used it to explain gains from trade.
+A negative externality leads a free market to do what? | Overproduce the good | Underproduce the good | Produce the efficient amount | Stop production | A Pigouvian tax can correct it.
+A pure public good is nonrival and what? | Nonexcludable | Nontaxable | Nonrenewable | Nonprofit | National defense is the classic case.
+In the prisoner's dilemma, the Nash equilibrium is what? | Both defect | Both cooperate | One of each | A random choice | Each does better by defecting whatever the other does.
+When the Federal Reserve wants to fight inflation, it usually does what? | Raises interest rates | Lowers interest rates | Cuts income taxes | Buys more bonds | Higher rates cool spending and borrowing.
+If the marginal propensity to consume is 0.8, the simple spending multiplier is what? | 5 | 0.8 | 1.25 | 4 | One divided by 1 minus 0.8 is 5.
+The short-run Phillips curve relates inflation to what? | Unemployment | Interest rates | Exports | Wealth | Friedman and Phelps argued there is no long-run tradeoff.
+What does a Gini coefficient of zero mean? | Perfect equality | Perfect inequality | Zero growth | Full employment | One means that one household receives all income.
+# Political science
+Who described the state of nature as "solitary, poor, nasty, brutish, and short"? | Thomas Hobbes | John Locke | Jean-Jacques Rousseau | Montesquieu | The phrase comes from Leviathan, from 1651.
+Rawls asks us to choose principles of justice from behind what? | A veil of ignorance | A social mask | An invisible hand | An iron cage | His difference principle allows inequality that helps the worst off.
+Weber defined the state by its monopoly on what? | Legitimate use of force | Taxation | Religion | Information | His three types of authority are traditional, charismatic and legal-rational.
+Duverger's law says single-member plurality voting favors what? | Two parties | Many parties | One party | No parties | Proportional systems tend toward several parties.
+What is the collective action problem, according to Mancur Olson? | Individuals free ride on group efforts | Groups always fight | Leaders ignore voters | Large groups act fastest | Small groups with concentrated benefits organize more easily.
+Realism in international relations assumes states act in what? | Anarchy | Harmony | World government | Perfect information | Liberal theory stresses institutions and trade.
+Constructivism stresses the role of what? | Ideas, norms and identities | Military strength only | Geography only | Natural resources | Alexander Wendt wrote that anarchy is what states make of it.
+Robert Putnam's Bowling Alone argues what declined? | Social capital | Voter intelligence | Economic growth | Sports funding | He tracked a drop in civic groups.
+In a parliamentary system, the executive does what? | Depends on the legislature's confidence | Is elected separately for a fixed term | Cannot be removed | Is chosen by courts | A no-confidence vote can bring the government down.
+In Federalist Number 10, Madison argued that factions are best controlled by what? | A large republic | A small democracy | A strong king | Banning parties | Many competing interests make majority tyranny less likely.

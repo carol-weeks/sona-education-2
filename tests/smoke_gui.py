@@ -83,7 +83,7 @@ def run(application):
         answer(law._activity, right)
         law._activity.on_next()
     saved = Progress(UserStore().user_dir("Sam"))
-    assert saved.unfinished["Law: The Constitution"]["index"] == 3
+    assert saved.unfinished["Law: Constitutional law"]["index"] == 3
     law.back()
     pump()
     assert "Continue at question 4" in win.get_focus().get_label()

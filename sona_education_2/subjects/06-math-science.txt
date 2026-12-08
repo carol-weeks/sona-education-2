@@ -1,56 +1,56 @@
-@ mathscience | Math and Science | _Math and Science | Numbers, algebra, life, matter, physics, Earth and space
-# Everyday math
-What is 7 times 8? | 56 | 54 | 63 | 48 | Seven eights are 56.
-What is 144 divided by 12? | 12 | 14 | 11 | 24 | Twelve times twelve is 144.
-What is 25 percent of 80? | 20 | 25 | 40 | 16 | Twenty-five percent is one quarter.
-What is one half plus one quarter? | Three quarters | Two sixths | One third | One eighth | One half equals two quarters.
-Which number is prime? | 29 | 21 | 27 | 33 | A prime has only two factors, one and itself.
-What is the average of 4, 8 and 12? | 8 | 6 | 12 | 24 | They add up to 24, and 24 divided by 3 is 8.
-What is 0.75 written as a fraction? | Three quarters | Seven fifths | One seventh | Two thirds | Seventy-five hundredths reduces to three quarters.
-A 40 dollar coat is 10 percent off. What does it cost now? | 36 dollars | 30 dollars | 39 dollars | 44 dollars | Ten percent of 40 is 4.
-How many inches are in 3 feet? | 36 | 24 | 30 | 48 | One foot is 12 inches.
-Using the order of operations, what is 2 plus 3 times 4? | 14 | 20 | 24 | 9 | Multiply first: 3 times 4 is 12, plus 2 is 14.
-# Algebra and geometry
-If x plus 5 equals 12, what is x? | 7 | 17 | 5 | 6 | Subtract 5 from both sides.
-If 3 times y equals 27, what is y? | 9 | 24 | 30 | 8 | Divide both sides by 3.
-What is 5 squared? | 25 | 10 | 52 | 15 | Five times five is 25.
-What is the square root of 81? | 9 | 8 | 40 | 18 | Nine times nine is 81.
-How many degrees do the angles of a flat triangle add up to? | 180 | 90 | 360 | 270 | This is true of every flat triangle.
-What is the area of a rectangle 6 feet long and 4 feet wide? | 24 square feet | 20 square feet | 10 square feet | 12 square feet | Area is length times width.
-What is the distance around a circle called? | The circumference | The radius | The diameter | The area | It equals pi times the diameter.
-A right triangle has short sides of 3 and 4. How long is the longest side? | 5 | 7 | 6 | 12 | Nine plus sixteen is 25, and its square root is 5.
-What is the probability of heads when you flip a fair coin? | One half | One quarter | One third | One sixth | There are two equally likely results.
-What is negative 3 times negative 4? | 12 | Negative 12 | Negative 7 | 7 | A negative times a negative is positive.
-# Life science
-What is the basic unit of life? | The cell | The atom | The organ | The gene | All living things are made of cells.
-What process do plants use to make food from sunlight? | Photosynthesis | Digestion | Fermentation | Evaporation | It also releases oxygen.
-What gas do plants take in to make food? | Carbon dioxide | Oxygen | Helium | Methane | They combine it with water.
-Which part of a cell releases most of its energy? | The mitochondria | The nucleus | The cell wall | The membrane | They are often called the powerhouse of the cell.
-What molecule carries genetic instructions? | D N A | Glucose | Water | Salt | It is shaped like a twisted ladder.
-What is an animal that eats only plants called? | A herbivore | A carnivore | An omnivore | A predator | Cows and rabbits are herbivores.
-Who proposed evolution by natural selection, along with Alfred Wallace? | Charles Darwin | Isaac Newton | Gregor Mendel | Louis Pasteur | He published On the Origin of Species in 1859.
-Which animal group do frogs belong to? | Amphibians | Reptiles | Mammals | Fish | Most amphibians start life in water.
-What do we call all living things and their surroundings in an area? | An ecosystem | A species | A cell | A fossil | A pond is a small ecosystem.
-Which of these is a mammal? | A dolphin | A shark | A penguin | A salmon | Dolphins breathe air and feed milk to their young.
-# Chemistry and physics
-What is the chemical formula for water? | H 2 O | C O 2 | N a C l | O 2 | Two hydrogen atoms join one oxygen atom.
-Which particle has a negative charge? | The electron | The proton | The neutron | The nucleus | Protons are positive and neutrons have no charge.
-What is the chemical symbol for gold? | A u | G o | G d | A g | It comes from the Latin word aurum.
-What is the p H of pure water? | 7 | 0 | 14 | 10 | Seven is neutral. Lower is acid and higher is a base.
-What is it called when a solid becomes a liquid? | Melting | Freezing | Boiling | Condensing | Ice melts at 32 degrees Fahrenheit, or zero Celsius.
-What force pulls objects toward Earth? | Gravity | Friction | Magnetism | Electricity | Isaac Newton described it with math.
-Newton's third law says every action has what? | An equal and opposite reaction | A larger reaction | No reaction | A slower reaction | A rocket pushes gas down and the gas pushes it up.
-What is the unit of electrical resistance? | The ohm | The volt | The watt | The newton | It is named after Georg Ohm.
-Which travels faster in air? | Light | Sound | Wind | A jet plane | Light moves about 186,000 miles each second.
-Sound cannot travel through which of these? | Empty space | Water | Steel | Air | Sound needs material to carry its vibrations.
-# Earth and space
-Which planet is closest to the sun? | Mercury | Venus | Earth | Mars | It goes around the sun in 88 days.
-Which planet is the largest in our solar system? | Jupiter | Saturn | Neptune | Earth | More than a thousand Earths would fit inside.
-What causes day and night? | Earth spinning on its axis | Earth going around the sun | The moon blocking the sun | Clouds covering the sky | One full spin takes about 24 hours.
-What causes the seasons? | The tilt of Earth's axis | Our changing distance from the sun | The phases of the moon | Ocean tides | When the north tilts toward the sun, it is summer there.
-What is the hot liquid rock below the ground called? | Magma | Lava | Granite | Sand | It is called lava once it reaches the surface.
-Which gas makes up most of Earth's air? | Nitrogen | Oxygen | Carbon dioxide | Hydrogen | Air is about 78 percent nitrogen and 21 percent oxygen.
-What tool measures earthquakes? | A seismograph | A barometer | A thermometer | A compass | It records shaking of the ground.
-Which type of rock forms when melted rock cools? | Igneous | Sedimentary | Metamorphic | Fossil | Granite is an example.
-What causes most of the ocean tides? | The moon's gravity | The wind | Whales | Earthquakes | The sun also plays a smaller part.
-What galaxy do we live in? | The Milky Way | Andromeda | The Sombrero | The Whirlpool | It has at least a hundred billion stars.
+@ mathscience | Math and Science | _Math and Science | College calculus, linear algebra and statistics, biology, chemistry and physics
+# Calculus
+What is the derivative of x cubed? | 3 x squared | x squared | 3 x | x to the fourth over 4 | Bring down the power and subtract one from it.
+What is the derivative of sine of x? | Cosine of x | Negative cosine of x | Negative sine of x | Tangent of x | The derivative of cosine is negative sine.
+What is the limit of sine x over x as x approaches zero? | 1 | 0 | Infinity | It does not exist | It is a basic limit with x in radians.
+What is the integral of 1 over x? | The natural log of the absolute value of x, plus C | Negative 1 over x squared, plus C | x plus C | e to the x, plus C | The power rule fails when the power is negative one.
+What is the derivative of e to the power 2 x? | 2 times e to the 2 x | e to the 2 x | 2 x times e to the 2 x minus 1 | e to the 2 x, divided by 2 | Use the chain rule.
+The product rule says the derivative of f times g is what? | f prime g plus f g prime | f prime times g prime | f prime g minus f g prime | f prime over g prime | The minus sign belongs to the quotient rule.
+What is the definite integral of 2 x from 0 to 3? | 9 | 6 | 3 | 18 | The antiderivative is x squared, and 9 minus 0 is 9.
+If f prime is zero and f double prime is positive at a point, what is there? | A local minimum | A local maximum | An inflection point | A vertical asymptote | The curve is concave up there.
+Which series diverges? | The sum of 1 over n | The sum of 1 over n squared | The sum of 1 over 2 to the n | The sum of 1 over n factorial | It is called the harmonic series.
+Which theorem links derivatives and integrals? | The fundamental theorem of calculus | The mean value theorem | The squeeze theorem | Rolle's theorem | Integration and differentiation undo each other.
+# Linear algebra and statistics
+A square matrix is invertible exactly when its determinant is what? | Not zero | Positive | Equal to one | Negative | A zero determinant means its columns are dependent.
+What is the determinant of the matrix with rows 1, 2 and 3, 4? | Negative 2 | 2 | 10 | Negative 10 | 1 times 4 minus 2 times 3 is negative 2.
+If A v equals lambda v for a nonzero v, what is lambda? | An eigenvalue | A basis | A pivot | A trace | The vector v is an eigenvector.
+The rank-nullity theorem says rank plus nullity equals what? | The number of columns | The number of rows | The determinant | The trace | It is the dimension of the domain.
+Two vectors are orthogonal when their dot product is what? | Zero | One | Negative | Equal to their lengths | Orthogonal means perpendicular.
+The central limit theorem says sample means approach which distribution? | Normal | Uniform | Exponential | Binomial | It holds for large samples from populations with finite variance.
+In a normal distribution, about what share lies within two standard deviations? | 95 percent | 68 percent | 50 percent | 99.7 percent | The shares are 68, 95 and 99.7 for one, two and three.
+Events A and B are independent. A is .4 and B is .5. What is the probability of both? | .20 | .90 | .10 | .70 | Multiply the probabilities.
+What does Bayes' theorem let you find? | P of A given B from P of B given A | The variance of a sum | The mode of a sample | The slope of a line | It also needs the prior probabilities.
+If sample size is multiplied by four, the standard error of the mean does what? | Halves | Doubles | Falls to one quarter | Stays the same | It depends on the square root of the sample size.
+# Biology
+In which organelle does the Krebs cycle occur in eukaryotes? | The mitochondrion | The chloroplast | The Golgi apparatus | The ribosome | Specifically, in the mitochondrial matrix.
+Where do the light-independent reactions of photosynthesis occur? | The stroma | The thylakoid membrane | The cytosol | The outer membrane | The Calvin cycle fixes carbon there.
+Which enzyme synthesizes messenger R N A in eukaryotes? | R N A polymerase 2 | D N A polymerase 1 | Helicase | Reverse transcriptase | It transcribes protein-coding genes.
+Which process produces four genetically distinct haploid cells? | Meiosis | Mitosis | Binary fission | Budding | Crossing over happens in prophase one.
+In Hardy-Weinberg equilibrium, if q is 0.3, what share are heterozygous carriers? | 42 percent | 9 percent | 49 percent | 21 percent | Two p q is 2 times 0.7 times 0.3.
+A cross of two heterozygotes for two unlinked genes gives which phenotype ratio? | 9 to 3 to 3 to 1 | 3 to 1 | 1 to 2 to 1 | 1 to 1 to 1 to 1 | It assumes complete dominance.
+What does the lac operon's repressor bind when lactose is absent? | The operator | The terminator | The ribosome | The start codon | Allolactose removes the repressor.
+Random change in allele frequency, strongest in small populations, is called what? | Genetic drift | Gene flow | Natural selection | Mutation pressure | Bottlenecks and founder effects are examples.
+A competitive inhibitor changes enzyme kinetics how? | Raises apparent K m, with V max unchanged | Lowers V max, with K m unchanged | Lowers both | Raises both | Enough substrate can outcompete it.
+Which molecule guides the Cas9 protein to its target? | A guide R N A | A messenger protein | A lipid tag | A transfer R N A | The C R I S P R system comes from bacterial immunity.
+# Chemistry
+How many moles are in 36 grams of water? | 2 | 1 | 18 | 0.5 | Water has a molar mass of about 18 grams.
+What is the p H of a 0.001 molar solution of hydrochloric acid? | 3 | 1 | 11 | 7 | It is a strong acid, and ten to the negative 3 gives 3.
+What is the hybridization of carbon in methane? | s p 3 | s p 2 | s p | s p 3 d | Its shape is tetrahedral, with angles near 109.5 degrees.
+Which element has the highest electronegativity? | Fluorine | Oxygen | Chlorine | Cesium | It is 4.0 on the Pauling scale.
+If a reaction is exothermic, raising the temperature shifts equilibrium how? | Toward reactants | Toward products | Not at all | Toward the catalyst | Le Chatelier's principle treats heat as a product.
+A reaction is spontaneous at constant temperature and pressure when Gibbs free energy change is what? | Negative | Positive | Zero | Equal to enthalpy | Delta G equals delta H minus T delta S.
+What does a catalyst lower? | Activation energy | Enthalpy of reaction | The equilibrium constant | Product yield at equilibrium | It speeds both directions equally.
+In an electrochemical cell, oxidation occurs where? | At the anode | At the cathode | In the salt bridge | In the wire | Reduction occurs at the cathode.
+An S N 2 reaction at a chiral carbon gives what? | Inversion of configuration | Retention | A racemic mixture | No reaction | The nucleophile attacks from the back side.
+For a first-order reaction, the half-life depends on what? | Only the rate constant | Initial concentration | Product amount | Volume | It is 0.693 divided by the rate constant.
+# Physics and Earth science
+An object dropped from rest falls about how far in 2 seconds, ignoring air? | 20 meters | 10 meters | 40 meters | 5 meters | Half of 9.8 times 2 squared is 19.6 meters.
+Doubling a moving object's speed does what to its kinetic energy? | Quadruples it | Doubles it | Halves it | Leaves it unchanged | Kinetic energy depends on speed squared.
+In a perfectly inelastic collision, what is conserved? | Momentum, but not kinetic energy | Kinetic energy only | Neither one | Both | The objects stick together.
+Doubling the distance between two charges changes the force to what? | One quarter | One half | Double | Four times | Coulomb's law is an inverse square law.
+Two 6 ohm resistors in parallel have what total resistance? | 3 ohms | 12 ohms | 6 ohms | 36 ohms | For equal pairs in parallel, take half.
+The second law of thermodynamics says entropy of an isolated system does what? | Never decreases | Never increases | Stays constant always | Reaches zero | It gives time a direction.
+Heisenberg's uncertainty principle limits joint knowledge of what? | Position and momentum | Mass and charge | Spin and color | Energy and temperature | The product is at least the reduced Planck constant over two.
+What did the photoelectric effect show? | Light energy comes in quanta | Light needs an ether | Electrons have no mass | Atoms cannot be split | Einstein's explanation won the 1921 Nobel Prize.
+Where do most deep-focus earthquakes occur? | Subduction zones | Mid-ocean ridges | Hot spots | Transform faults | A cold slab sinks far into the mantle there.
+A star of the sun's mass ends as what? | A white dwarf | A neutron star | A black hole | A brown dwarf | The Chandrasekhar limit is about 1.4 solar masses.
