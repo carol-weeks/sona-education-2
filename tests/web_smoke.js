@@ -58,6 +58,7 @@ app.whenReady().then(async () => {
       ok(quizButton(1).textContent.includes("Best score 90"), "best"); go("Back");
       for (const s of CONTENT.subjects) { go(s.name); seen();
         for (let n = 1; n <= 5; n++) { quizButton(n).click(); seen(); doQuiz(); seen(); go("Back"); }
+        go("Textbook"); seen(); go("Chapter 1: " + s.chapters[0][0]); seen(); while (find("Next chapter")) { go("Next chapter"); seen(); } go("Take this chapter's quiz"); doQuiz(); go("Back"); seen(); go("Back"); ok(find("Continue at chapter 5"), "bookmark"); go("Back");
         go("Challenge quiz"); doQuiz(); go("Back");
         go("Study sheets"); seen(); while (find("Next")) { go("Next"); seen(); } go("Back");
         for (const [n, p] of s.passages.entries()) { go("Passage " + (n + 1) + ": " + p.title); seen(); go("Answer the questions"); seen(); ok(document.querySelector("details").textContent.includes(p.text.slice(0, 50)), "passage"); document.querySelector("summary").click(); await tick(20); looks(); doQuiz(); go("Back"); }

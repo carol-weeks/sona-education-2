@@ -12,7 +12,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { tell("Could not save. The storage for this app may be full."); } }
 };
 const readerOn = () => !!(native && native.isScreenReaderOn && native.isScreenReaderOn());
-const newUser = () => ({ settings: { speech: null, rate: 1, size: "", theme: "" }, quizzes: {}, unfinished: {} });
+const newUser = () => ({ settings: { speech: null, rate: 1, size: "", theme: "" }, quizzes: {}, unfinished: {}, books: {} });
 // users: [{ name, salt, hash }]. Without a password there is no salt or hash.
 let users = store.get("users", []), user = null, me = newUser();
 function loadUser(name) {
@@ -146,6 +146,21 @@ function quiz(subject, title, make, back, passage) {
   }
   show();
 }
+function textbook(s, back) {
+  const mark = me.books[s.name], here = () => textbook(s, back);
+  page(s.name + " textbook", back, [
+    ...(mark === undefined ? [] : [button("Continue at chapter " + (mark + 1), () => chapter(s, mark, here))]),
+    ...s.chapters.map(([t], n) => button("Chapter " + (n + 1) + ": " + t, () => chapter(s, n, here)))], "Choose a chapter.");
+}
+function chapter(s, n, back) {
+  const [t, x] = s.chapters[n], z = s.quizzes[n], head = "Chapter " + (n + 1) + ": " + t;
+  me.books[s.name] = n; save();
+  const kids = [para("Chapter " + (n + 1) + " of " + s.chapters.length), ...x.split("\n\n").map(para), button("Read aloud", () => voice(head + ". " + x)), button("Stop reading", hush),
+    button("Take this chapter's quiz", () => quiz(s.name, z.title, () => sample(z.qs, z.qs.length), () => chapter(s, n, back)))];
+  if (n + 1 < s.chapters.length) kids.push(button("Next chapter", () => chapter(s, n + 1, back)));
+  if (n > 0) kids.push(button("Previous chapter", () => chapter(s, n - 1, back)));
+  page(head, back, kids);
+}
 function passagePage(subject, p, back) {
   page(p.title, back, [...p.text.split("\n\n").map(para), button("Read aloud", () => voice(p.title + ". " + p.text)), button("Stop reading", hush),
     button("Answer the questions", () => quiz(subject, "Passage: " + p.title, () => p.qs.map(mix), back, p))]);
@@ -223,11 +238,12 @@ function subject(s) {
     return w.join(". ") || "Not started";
   };
   page(s.name, home, [para(s.desc),
+    button("Textbook", () => textbook(s, here), me.books[s.name] === undefined ? s.chapters.length + " chapters. Not started" : "Continue at chapter " + (me.books[s.name] + 1)),
     ...s.quizzes.map((z, n) => button("Quiz " + (n + 1) + ": " + z.title, () => quiz(s.name, z.title, () => sample(z.qs, z.qs.length), here), status(z.title))),
     button(CHALLENGE, () => quiz(s.name, CHALLENGE, () => sample(s.quizzes.flatMap(z => z.qs), 10), here), "Ten surprise questions. " + status(CHALLENGE)),
     button("Study sheets", () => sheets(s.quizzes.map(z => z.sheet), here), "Questions with their answers"),
     ...s.passages.map((p, n) => button("Passage " + (n + 1) + ": " + p.title, () => passagePage(s.name, p, here), "Read, then answer questions. " + status("Passage: " + p.title)))
-  ], "Choose a quiz or a reading passage.");
+  ], "Choose the textbook, a quiz, or a passage.");
 }
 
 // ---- Progress and settings ----------------------------------------------

@@ -17,7 +17,7 @@ data = {"version": __version__, "subjects": [
     {"name": s.name, "desc": s.description, "quizzes": [
         {"title": z.title, "sheet": z.study_sheet(), "qs": [
             {"q": q.text, "c": q.choices, "a": q.answer, "e": q.explanation}
-            for q in z.questions]} for z in s.quizzes], "passages": [
+            for q in z.questions]} for z in s.quizzes], "chapters": s.chapters, "passages": [
         {"title": p.title, "text": p.text, "qs": [
             {"q": q.text, "c": q.choices, "a": q.answer, "e": q.explanation}
             for q in p.questions]} for p in s.passages]} for s in SUBJECTS]}

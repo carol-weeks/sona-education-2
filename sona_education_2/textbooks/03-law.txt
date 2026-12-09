@@ -1,0 +1,30 @@
+# Constitutional law
+The Constitution grants Congress limited powers, but they have been read broadly. McCulloch v. Maryland, in 1819, upheld a national bank under the Necessary and Proper Clause and barred states from taxing it. The commerce power grew through the twentieth century until United States v. Lopez, in 1995, held that it did not reach guns near schools. When valid federal law conflicts with state law, the federal law prevails. This is preemption. Presidents too have limits: in the Youngstown case, Justice Jackson wrote that a president's power is weakest when acting against the will of Congress.
+
+Through the Fourteenth Amendment, most of the Bill of Rights now binds the states, a process called selective incorporation. Equal protection cases use three levels of review. Racial classifications face strict scrutiny, sex classifications face intermediate scrutiny, and most other laws need only a rational basis.
+
+Speech is strongly protected. Under Brandenburg v. Ohio, advocacy may be punished only if it is directed to and likely to produce imminent lawless action. Under New York Times v. Sullivan, public officials suing for defamation must prove actual malice. And no court will hear a case without standing: an injury, caused by the defendant, that a court can redress.
+# Contracts and property
+A contract needs an offer, an acceptance and consideration, which is a bargained-for exchange. Courts seldom ask whether the bargain was fair. Under the mailbox rule, an acceptance takes effect when properly sent. Some contracts, such as those for land, must be in writing under the Statute of Frauds. Where there is no bargain, promissory estoppel may protect someone who reasonably relied on a promise. Sales of goods are governed by Article 2 of the Uniform Commercial Code.
+
+If a contract is broken, the usual remedy is expectation damages, which put the injured party where performance would have. Hadley v. Baxendale limits these to losses that were foreseeable. A mill could not recover profits lost because a shaft arrived late, since the carrier did not know the mill would stand idle.
+
+Property is often described as a bundle of rights. A fee simple absolute is the fullest ownership, and a life estate lasts only for a lifetime. Joint tenants have the right of survivorship, so that a dead owner's share passes to the others. Tenants in common do not. A person who openly occupies land without permission for long enough may gain title by adverse possession.
+# Torts
+A tort is a civil wrong. The most common is negligence, which has four elements: duty, breach, causation and damages. Judge Learned Hand suggested that conduct is negligent when the burden of a precaution is less than the probability of harm times its size. In Palsgraf, a package exploded and injured a woman far down the platform. Judge Cardozo held that the railroad owed her no duty, because harm to her was not foreseeable. If an accident speaks for itself, as when a barrel falls from a window, res ipsa loquitur lets a jury infer negligence.
+
+Plaintiffs may share the blame. Under pure comparative negligence, recovery is reduced by the plaintiff's share of fault. Under the eggshell rule, a defendant must pay for the full harm even if the victim was unusually fragile. Employers answer for employees acting within the scope of their work.
+
+Intentional torts include battery, a harmful or offensive contact, and assault, causing someone to expect one. Strict liability needs no fault at all. It applies to abnormally dangerous activities, such as blasting. Punitive damages go beyond compensation, to punish and deter.
+# Criminal law and procedure
+Most crimes join an act, the actus reus, with a guilty mind, the mens rea. The Model Penal Code lists four mental states: purpose, knowledge, recklessness and negligence. A reckless person is aware of a serious risk and ignores it. A negligent person should have been aware. Conspiracy is an agreement to commit a crime. Under the felony murder rule, a death during a dangerous felony can be murder without any intent to kill. The M'Naghten test for insanity asks whether the accused knew what they were doing, or that it was wrong.
+
+The Fourth Amendment forbids unreasonable searches. Katz v. United States asks whether a person had a reasonable expectation of privacy. A full arrest needs probable cause, but Terry v. Ohio allows a brief stop on reasonable suspicion. Since Mapp v. Ohio, state courts must generally exclude evidence that was seized illegally.
+
+Trials must be fair. Under Brady v. Maryland, prosecutors must disclose material evidence that favors the defense. Gideon v. Wainwright gave poor defendants a lawyer in serious cases, and Strickland v. Washington lets a conviction be challenged when counsel performed deficiently and it mattered.
+# Civil procedure and legal reasoning
+Before deciding a case, a court must have power over the subject and the parties. Federal courts hear questions of federal law, and disputes between citizens of different states when more than 75,000 dollars is at stake. Under Erie, a federal court in such a diversity case applies state substantive law and federal procedure. International Shoe permits a state to judge an out-of-state defendant who has minimum contacts with it. If no material fact is genuinely disputed, a judge may grant summary judgment without a trial.
+
+At trial, lawyers question possible jurors in voir dire, and Batson forbids strikes based on race. Hearsay, an out-of-court statement offered to prove what it asserts, is kept out unless an exception applies.
+
+Common law courts follow precedent, a practice called stare decisis. The binding rule of a case is its holding. Remarks not needed for the decision are dicta. Interpreters of the Constitution differ: originalists look to its public meaning when adopted, while others see a living document. The Supreme Court chooses most of its cases by writ of certiorari, which takes the votes of four justices.

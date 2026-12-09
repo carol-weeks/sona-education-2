@@ -1,0 +1,30 @@
+# Narrative craft
+Every narrative has two orders. The fabula is the sequence in which events happened. The syuzhet is the order in which they are told. A writer may begin in medias res, in the middle of things, and supply the past later. E. M. Forster distinguished story from plot: "the king died and then the queen died" is a story, while "the king died, and then the queen died of grief" is a plot, because it gives a cause.
+
+Who tells the tale matters as much as what happens. A homodiegetic narrator is a character in the story, and a heterodiegetic narrator stands outside it. Wayne Booth called a narrator unreliable when the reader has reason to doubt the account. Free indirect discourse keeps the third person but takes on a character's own words and judgments, so that the reader seems to overhear thought. A frame narrative sets one story within another, as in Frankenstein.
+
+Much of craft is restraint. Hemingway compared a story to an iceberg, most of which lies under water. T. S. Eliot sought an objective correlative, a set of objects or events that evokes an emotion without naming it. James Joyce built stories toward an epiphany, when a character suddenly sees the truth.
+# Poetry and prosody
+Prosody is the study of sound patterns in verse. A foot is a unit of stress. The iamb goes from unstressed to stressed, as in begin. The trochee reverses it, as in garden. The anapest has two unstressed syllables and then a stressed one, and the dactyl is the reverse, as in merrily. Five feet make pentameter. Blank verse is unrhymed iambic pentameter, while free verse has no regular meter.
+
+Lines and sentences pull against each other. When a sentence runs past the line break, it is enjambed. A pause within a line is a caesura. Gerard Manley Hopkins invented sprung rhythm, which counts only the stresses.
+
+Fixed forms set a problem for the poet to solve. The Petrarchan sonnet has an octave and a sestet, with a turn of thought, or volta, usually between them. The Shakespearean sonnet has three quatrains and a closing couplet. The villanelle repeats two lines through nineteen, as in Dylan Thomas's Do Not Go Gentle into That Good Night. The sestina repeats six end words in a changing order. Figures of speech add meaning: metonymy names a thing by something associated with it, such as the crown for a monarch.
+# Drama and screenwriting
+In the Poetics, Aristotle ranked plot first among the parts of tragedy. A tragic hero falls through hamartia, an error. The plot turns on peripeteia, a reversal, and anagnorisis, a recognition. In Oedipus the King, both come together. Because we already know what Oedipus does not, the play is full of dramatic irony. Its end brings catharsis, the release of pity and fear.
+
+Modern theater pulled in two directions. Stanislavski trained actors to find truthful motives, so that the audience would believe. Brecht wanted the audience to stay critical. His alienation effect used songs, signs and visible machinery to remind people that they were watching a play. Chekhov advised economy: a gun hung on the wall in the first act should later go off.
+
+A script is a plan for performance. Each screenplay scene begins with a slug line that states interior or exterior, the place, and the time of day. One page runs for about a minute on screen. Since a script can show only what is seen and heard, thoughts must become action or subtext, the meaning beneath the words. Two people arguing over a parking space may really be arguing about a marriage.
+# Literary movements and theory
+Romantic writers prized emotion and imagination. Keats praised negative capability, the power to remain in doubt without grasping for facts. Modernists, urged by Ezra Pound to make it new, broke up old forms after the turn of the twentieth century. Magical realism, as in Garcia Marquez, reports marvels in a calm, everyday voice.
+
+Theories ask where meaning lives. The New Critics found it in the text and practiced close reading. Wimsatt and Beardsley warned against the intentional fallacy, judging a work by its author's aims, and the affective fallacy, judging it by the reader's feelings. Roland Barthes, in The Death of the Author, handed meaning to the reader. The Russian Formalist Viktor Shklovsky said that art makes the familiar strange, so that we notice it again. Julia Kristeva called the web of links among texts intertextuality.
+
+Other critics ask whose voices are heard. Virginia Woolf, in A Room of One's Own, argued that women needed money and privacy in order to write. Edward Said's Orientalism showed how Western writing had invented an exotic East that served empire. Such questions matter to writers as well as critics, for every story chooses who may speak.
+# Revision, nonfiction and publishing
+Revision moves from large to small. Developmental editing considers structure, character and argument. Copyediting then attends to sentences, and proofreading catches what remains. Two common faults are the comma splice, which joins two sentences with only a comma, and the dangling modifier, as in "Walking home, the rain soaked my coat," where the rain seems to be walking.
+
+Rhetorical figures shape rhythm. Anaphora repeats an opening. Polysyndeton repeats conjunctions, and asyndeton leaves them out. Chiasmus reverses a pattern: ask not what your country can do for you, ask what you can do for your country.
+
+Creative nonfiction uses the tools of fiction on facts. New Journalists such as Tom Wolfe and Joan Didion wrote in scenes. The lyric essay proceeds by association, like a poem. All of them owe the reader honesty. To publish a book, a writer usually sends a query letter, a one-page pitch, to agents. Short works go to magazines, many of which permit simultaneous submissions as long as you withdraw a piece that is accepted elsewhere. A publisher may pay an advance, which is counted against future royalties.

@@ -1,0 +1,30 @@
+# Sociological theory
+Sociology asks how society shapes lives. C. Wright Mills called this the sociological imagination, the ability to connect personal troubles with public issues. Emile Durkheim showed that even suicide has social patterns. Where norms break down, people suffer anomie. Karl Marx found the key in class: workers produce surplus value beyond their wages, and owners keep it. Max Weber gave ideas more weight. He argued that the Protestant ethic of hard work and self-denial had fed the spirit of capitalism.
+
+Later sociologists studied how order is kept up. Robert Merton separated the manifest functions of an institution, which are intended, from its latent functions, which are not. Pierre Bourdieu showed that cultural capital, meaning tastes and knowledge, passes on advantage. Schools reward it as if it were talent.
+
+Others looked closely at daily life. Erving Goffman compared it to theater, where we manage the impressions we give. Arlie Hochschild described emotional labor, as when a flight attendant must seem cheerful. Howard Becker's labeling theory holds that deviance lies less in the act than in the reaction to it. Kimberle Crenshaw's term intersectionality points out that race, gender and other positions combine, so that a person's experience is more than the sum of its parts.
+# Anthropology
+Cultural anthropology seeks to understand ways of life from within. Franz Boas rejected racial rankings of peoples and taught that each culture must be understood through its own history. Bronislaw Malinowski made long fieldwork the standard. In the Trobriand Islands he described the kula ring, in which necklaces and armbands travel in opposite directions and bind the islands together. Marcel Mauss concluded that no gift is free: each creates a duty to give, receive and return.
+
+Anthropologists distinguish the emic view, that of insiders, from the etic view, that of the outside analyst. Clifford Geertz called for thick description. A wink and a twitch look the same, and only context tells them apart. Language is part of the picture. The Sapir-Whorf hypothesis says that language shapes thought, and weaker forms of it have support. Rites of passage carry people from one status to another through a liminal, in-between stage.
+
+Archaeology and biological anthropology look further back. Radiocarbon dating works to about 50,000 years. Lucy, an Australopithecus afarensis who lived 3.2 million years ago, walked upright long before large brains appeared.
+# Human geography and population
+The demographic transition model describes how populations change as countries develop. At first both birth and death rates are high. Death rates fall, and the population grows quickly. Then birth rates fall as well, and growth slows. At a fertility rate of about 2.1 children per woman, a population replaces itself. Thomas Malthus had feared that population would outrun food, but he did not foresee modern farming or birth control.
+
+Geographers build models of space. Von Thunen showed why perishable and heavy goods are produced near a market and cattle are raised far away. Christaller's central place theory explains why there are many villages and few cities. Wallerstein divided the world economy into core, semi-periphery and periphery, tied by unequal exchange.
+
+Maps and borders carry power. The Mercator projection keeps compass directions true but enlarges lands near the poles. Gerrymandering draws districts to favor a party, by packing opponents together or cracking them apart. In the 1930s, federal maps graded neighborhoods by race, and redlining denied loans to many of them. A nation, such as the Kurds, may be a people without a state of its own.
+# Economics
+Because resources are scarce, every choice has an opportunity cost, the best alternative given up. David Ricardo showed that trade can benefit both sides when each makes what it can make at the lower opportunity cost, its comparative advantage. Price elasticity tells how strongly buyers respond. If demand is elastic, raising the price lowers revenue. A firm earns the most profit where marginal revenue equals marginal cost.
+
+Markets can fail. With a negative externality, such as pollution, the market produces too much, and a tax can correct it. Public goods are nonrival and nonexcludable, so people may ride free. The prisoner's dilemma shows how rational choices can leave everyone worse off.
+
+Macroeconomics studies the whole economy. When the Federal Reserve raises interest rates, borrowing falls and inflation cools. New spending is multiplied as it passes from hand to hand: if people spend 0.8 of each extra dollar, the simple multiplier is 5. The Phillips curve suggests a trade between inflation and unemployment in the short run, but Friedman and Phelps argued that none exists in the long run. The Gini coefficient measures inequality, from 0, perfect equality, to 1.
+# Political science
+Why obey a government? Thomas Hobbes said that without one, life would be "solitary, poor, nasty, brutish, and short." John Rawls asked what rules we would choose behind a veil of ignorance, not knowing our own place in society. He thought we would permit only inequalities that help the worst off. Max Weber defined the state as holding a monopoly on the legitimate use of force.
+
+Institutions shape behavior. Duverger's law says that single-member districts won by plurality favor two parties, while proportional systems favor several. In a parliamentary system, the executive depends on the confidence of the legislature. In a presidential system, the two are elected separately. James Madison, in Federalist Number 10, hoped that a large republic would hold so many factions that none could dominate. Mancur Olson explained why large groups often fail to act: each member hopes that others will do the work. Robert Putnam warned that Americans' social capital was in decline.
+
+Among nations there is no ruler. Realists conclude that states must look to their own power. Liberals trust in trade and institutions. Constructivists reply that anarchy is what states make of it, since interests depend on ideas and norms.

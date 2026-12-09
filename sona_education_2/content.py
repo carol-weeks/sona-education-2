@@ -9,6 +9,8 @@ Then each quiz is a title line and its questions:
   question | right answer | wrong | wrong | wrong | explanation
 After the quizzes come reading passages, each followed by its questions:
   > Passage title | text, with \\n\\n between paragraphs
+The textbooks folder has a file of the same name for each subject, with one
+chapter for each quiz, in the same order: a "# Quiz title" line and paragraphs.
 No GTK here, so the phone and Windows versions can use it too.
 """
 
@@ -17,6 +19,7 @@ import os
 from .model import Question
 
 FOLDER = os.path.join(os.path.dirname(__file__), "subjects")
+TEXTBOOKS = os.path.join(os.path.dirname(__file__), "textbooks")
 
 
 class Quiz:
@@ -46,10 +49,20 @@ class Subject:
         self.description = description
         self.quizzes = []
         self.passages = []
+        self.chapters = []  # (title, text), one for each quiz
 
     @property
     def questions(self):
         return [q for quiz in self.quizzes for q in quiz.questions]
+
+
+def load_textbook(path, subject):
+    with open(path, encoding="utf-8") as fh:
+        for block in ("\n" + fh.read()).split("\n# ")[1:]:
+            title, text = block.split("\n", 1)
+            subject.chapters.append((title.strip(), text.strip()))
+    if [c[0] for c in subject.chapters] != [q.title for q in subject.quizzes]:
+        raise ValueError("%s: chapters do not match the quizzes" % path)
 
 
 def load(folder=FOLDER):
@@ -82,6 +95,7 @@ def load(folder=FOLDER):
                 else:
                     (subject.passages or subject.quizzes)[-1].questions.append(
                         Question(parts[0], parts[1:5], 0, parts[5]))
+        load_textbook(os.path.join(TEXTBOOKS, name), subject)
     return subjects
 
 

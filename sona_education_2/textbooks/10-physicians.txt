@@ -1,0 +1,30 @@
+# Anatomy
+Anatomy has its own language of direction. Anterior is toward the front, and posterior toward the back. Medial is toward the midline. Proximal is nearer to the point of attachment and distal is farther, so the wrist is distal to the elbow.
+
+The heart has four chambers. Blood returns from the body to the right atrium, passes the tricuspid valve to the right ventricle, and goes out to the lungs. It comes back to the left atrium, passes the mitral valve, and leaves through the aorta. The first branches of the aorta, the coronary arteries, feed the heart itself. Blood from the gut goes through the hepatic portal vein to the liver before it reaches the rest of the body.
+
+Nerves link structure to symptoms. The phrenic nerve, from C 3, 4 and 5, moves the diaphragm, so a high neck injury can stop breathing. The median nerve runs through the carpal tunnel, and pressure there numbs the thumb side of the hand. The second cranial nerve carries vision from the retina, whose fovea sees most sharply. In the shoulder, four rotator cuff muscles steady the joint, and the supraspinatus tears most often. At the hip, the femur sits in a deep socket, the acetabulum.
+# Physiology
+The body holds its inner state steady, which is called homeostasis. The heartbeat starts in the S A node. Cardiac output is heart rate times stroke volume: 70 beats of 70 milliliters is about 4.9 liters a minute. Hemoglobin carries oxygen, and working tissue, being warmer and richer in carbon dioxide, shifts its curve to the right so that it lets go of more. Breathing also sets acidity. Breathing too fast blows off carbon dioxide and causes respiratory alkalosis.
+
+The kidneys filter about 180 liters a day and take nearly all of it back, most of it in the proximal tubule. When the body is dry, antidiuretic hormone inserts water channels in the collecting duct. When pressure falls, the kidney releases renin, which leads to angiotensin 1. An enzyme found mainly in the lungs converts it to angiotensin 2, which tightens vessels and saves salt.
+
+Hormones fine-tune the rest. In the pancreas, beta cells release insulin, which lowers blood sugar, and alpha cells release glucagon, which raises it. Parathyroid hormone raises blood calcium. In the menstrual cycle, a surge of L H triggers ovulation.
+# Pathology and immunology
+The immune system has two arms. The innate arm is quick and general. The adaptive arm is slow at first, but it remembers. B cells become plasma cells, which make antibodies. IgM comes first, IgG crosses the placenta, and IgE drives allergy. Helper T cells, marked C D 4, direct the response, and these are the cells that H I V attacks. Sometimes defense does harm. Type 1 hypersensitivity, which includes anaphylaxis, works through IgE in minutes. Type 4, as with poison ivy, works through T cells over days.
+
+Bacteria are sorted by the Gram stain. Those with a thick wall of peptidoglycan hold the purple dye and are Gram-positive. Those with a thin wall and an outer membrane turn pink.
+
+Disease can start with one molecule. In sickle cell disease, a single change in beta globin makes red cells stiffen. Cancers are named for their tissue: carcinomas from epithelium, sarcomas from connective tissue. Tests give clues. Troponin rises when heart muscle is damaged, and a hemoglobin A 1 c of 6.5 percent or more indicates diabetes. In retinitis pigmentosa, rods usually fail first, so night vision goes early.
+# Pharmacology and clinical reasoning
+Drug names offer hints. Those ending in pril, like lisinopril, block angiotensin converting enzyme and may cause a cough. Those ending in olol, like metoprolol, are beta blockers and slow the heart. Statins block HMG-CoA reductase and lower cholesterol. Some drugs have antidotes: naloxone for opioids, flumazenil for benzodiazepines, and N-acetylcysteine for acetaminophen. After each half-life, half of what was left remains, so two half-lives leave a quarter.
+
+Tests are never perfect. Sensitivity is the share of sick people who test positive. Specificity is the share of healthy people who test negative. What the patient wants to know, the chance that a positive result is right, is the positive predictive value, and it depends on how common the disease is. When a disease is rare, most positives may be false.
+
+Treatments should be tested too. The randomized controlled trial is the strongest single design. Its results are clearest in absolute numbers. If a drug lowers risk from 10 percent to 8, the absolute reduction is 2 percent, and 50 people must be treated to help one.
+# Ethics, history and public health
+Medical ethics is often built on four principles: autonomy, beneficence, nonmaleficence and justice. Autonomy requires informed consent from a patient with the capacity to decide. Confidentiality is strong but not absolute. After the Tarasoff case, a therapist may have to protect a person whom a patient threatens.
+
+These rules were learned at a cost. In the Tuskegee study, researchers withheld treatment from Black men with syphilis for decades, to watch the disease. The Belmont Report of 1979 followed. Henrietta Lacks's cells were taken without her consent and became HeLa, one of the most important cell lines in science.
+
+Public health protects whole populations. In 1854 John Snow mapped cholera deaths in London and traced them to the Broad Street pump. Ignaz Semmelweis showed that hand washing prevents childbed fever, and was largely ignored. Today we track incidence, the new cases, and prevalence, all existing cases. R naught is the number of people one case infects when no one is immune. Prevention comes at three levels: primary stops disease from starting, as vaccines do; secondary finds it early, as screening does; and tertiary limits its harm.

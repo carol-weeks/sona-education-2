@@ -132,6 +132,7 @@ class Progress:
             data = load_json(os.path.join(directory, "progress.json"), {})
         self.quizzes = data.get("quizzes", {})
         self.unfinished = data.get("unfinished", {})
+        self.bookmarks = data.get("bookmarks", {})  # textbook chapters
 
     def is_empty(self):
         return not (self.quizzes or self.unfinished)
@@ -155,6 +156,10 @@ class Progress:
                           for q in questions]}
         self.save()
 
+    def keep_bookmark(self, name, index):
+        self.bookmarks[name] = index
+        self.save()
+
     def forget_place(self, name):
         if self.unfinished.pop(name, None):
             self.save()
@@ -163,7 +168,8 @@ class Progress:
         if self.directory:
             save_json(os.path.join(self.directory, "progress.json"),
                       {"quizzes": self.quizzes,
-                       "unfinished": self.unfinished})
+                       "unfinished": self.unfinished,
+                       "bookmarks": self.bookmarks})
 
 
 # --------------------------------------------------------------------------
@@ -619,18 +625,21 @@ class QuizView(Gtk.Box):
 class LessonView(Gtk.Box):
     """Shows one or more (title, text) lessons with read-aloud controls."""
 
-    def __init__(self, section, lessons, extra=None):
+    def __init__(self, section, lessons, extra=None, kind="Study sheet",
+                 start=0, on_page=None):
         super().__init__(orientation=Gtk.Orientation.VERTICAL, spacing=10)
         self.section = section
         self.ctx = section.ctx
         self.lessons = lessons
-        self.index = 0
+        self.kind = kind
+        self.on_page = on_page  # told the number of each page shown
+        self.index = start
 
         self.counter = body_label()
         self.title_label = heading("")
         make_readable(self.title_label)
         self.text_view = reading_view(
-            "Study sheet" if len(lessons) > 1 else lessons[0][0])
+            kind if len(lessons) > 1 else lessons[0][0])
         scroller = Gtk.ScrolledWindow()
         scroller.set_shadow_type(Gtk.ShadowType.IN)
         scroller.set_min_content_height(220)
@@ -666,8 +675,8 @@ class LessonView(Gtk.Box):
 
     def show_lesson(self, speak=False):
         title, text = self.lessons[self.index]
-        self.counter.set_text("Study sheet %d of %d" % (self.index + 1,
-                                                    len(self.lessons)))
+        self.counter.set_text("%s %d of %d" % (
+            self.kind, self.index + 1, len(self.lessons)))
         self.title_label.set_markup("<b><big><big>%s</big></big></b>"
                                     % GLib.markup_escape_text(title))
         set_a11y(self.title_label, title)
@@ -677,6 +686,8 @@ class LessonView(Gtk.Box):
         self.prev_btn.set_sensitive(self.index > 0)
         self.next_btn.set_sensitive(self.index < len(self.lessons) - 1)
         self.title_label.grab_focus()
+        if self.on_page:
+            self.on_page(self.index)
         if speak:
             self.ctx.say("%s. Press Alt R to hear it read aloud." % title)
 

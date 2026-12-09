@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 # Copyright (C) 2026  Sona Education 2 contributors
-"""One app (psychology, law and so on): its quizzes, passages and study sheets."""
+"""One app (psychology, law and so on): its textbook, quizzes, passages and study sheets."""
 
 from gi.repository import GLib
 
@@ -14,7 +14,7 @@ class SubjectSection(Section):
         self.subject = subject
         self.key = subject.key
         self.title = subject.name
-        self.intro = "%s. Choose a quiz or a reading passage." % subject.description.rstrip(".")
+        self.intro = "%s. Choose the textbook, a quiz, or a passage." % subject.description.rstrip(".")
         self._last = 0
         super().__init__(ctx)
 
@@ -31,11 +31,16 @@ class SubjectSection(Section):
         return ". ".join(words) or "Not started"
 
     def build_menu(self):
-        items = []
+        mark = self.ctx.progress.bookmarks.get(self.title)
+        items = [("Text_book. %s." % (
+            "Not started" if mark is None else
+            "Continue at chapter %d" % (mark + 1)),
+            self.open_textbook,
+            "%d chapters, one for each quiz" % len(self.subject.chapters))]
         for n, quiz in enumerate(self.subject.quizzes, 1):
             items.append(("Quiz _%d: %s. %s." % (n, quiz.title,
                                                  self.status(quiz.title)),
-                          lambda q=quiz, n=n: self.open_quiz(q, n - 1),
+                          lambda q=quiz, n=n: self.open_quiz(q, n),
                           "%d questions" % len(quiz.questions)))
         last = len(items)
         items.append(("_Challenge quiz. %s." % self.status(CHALLENGE),
@@ -67,6 +72,25 @@ class SubjectSection(Section):
         self.open_activity(QuizView(
             self, quiz.title,
             lambda: sample_questions(quiz.questions, len(quiz.questions))))
+
+    def open_textbook(self):
+        self._last = 0
+        name = self.title
+        chapters = self.subject.chapters
+        mark = self.ctx.progress.bookmarks.get(name, 0)
+        view = LessonView(
+            self, [("Chapter %d: %s" % (n, title), text)
+                   for n, (title, text) in enumerate(chapters, 1)],
+            extra=("Take this chapter's _quiz",
+                   # After the click ends, as the button itself goes away.
+                   lambda: GLib.idle_add(self.chapter_quiz, view)),
+            kind="Chapter", start=min(mark, len(chapters) - 1),
+            on_page=lambda i: self.ctx.progress.keep_bookmark(name, i))
+        self.open_activity(view)
+
+    def chapter_quiz(self, view):
+        self.open_quiz(self.subject.quizzes[view.index], view.index + 1)
+        return False
 
     def open_passage(self, passage, position):
         self._last = position

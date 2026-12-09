@@ -1,0 +1,30 @@
+# Algorithms and data structures
+An algorithm is judged by how its cost grows with the size of its input, n. Big O notation gives the rate. Binary search, which halves a sorted list at each step, takes log n time. Good sorting takes n log n. Quicksort usually achieves this, but a run of bad pivots makes it n squared.
+
+Data structures trade one cost for another. A stack is last in, first out, like a pile of plates. A queue is first in, first out. A hash table finds a key in constant time on average. A binary search tree keeps keys in order, and an in-order walk visits them sorted. Graphs model networks. Breadth-first search uses a queue and finds the fewest steps between two points. Dijkstra's algorithm handles weighted edges, as long as none is negative.
+
+Dynamic programming solves problems whose parts overlap, by storing each answer once. Yet some problems resist. P is the class that can be solved quickly, and N P is the class whose answers can be checked quickly. Whether they are equal is unknown, though most experts doubt it. Alan Turing proved that some problems cannot be solved at all. No program can decide, for every program and input, whether it will halt.
+# Computer systems
+Computers store everything in bits. In binary, each place is worth twice the one before, so 1011 is 8 plus 2 plus 1, or 11. Hexadecimal groups four bits into one digit, and F F is 255. Two's complement represents negative numbers: 8 bits hold from negative 128 to 127.
+
+Memory forms a hierarchy. Registers are fastest and smallest, followed by cache, main memory and disk. The operating system gives each process its own virtual memory, and page tables translate virtual addresses into physical ones. This keeps programs from disturbing one another. Threads within a process share memory, which makes cooperation quick and errors easy. If the result depends on which thread runs first, there is a race condition. A lock prevents it, but two threads that each wait for the other's lock are in deadlock.
+
+A compiler translates source code to machine code. Its lexer breaks text into tokens, and its parser builds a tree. Adding processors helps only so much. By Amdahl's law, the part that must run in sequence limits the speedup. If a tenth of the work is serial, no number of processors can make it more than ten times faster.
+# Networks and databases
+The internet is built in layers. I P moves packets between machines. T C P adds reliable, ordered delivery, and begins with a three-way handshake: SYN, SYN-ACK, ACK. U D P skips these promises and is faster, which suits live sound. D N S turns names into addresses, A R P finds hardware addresses on a local network, and B G P directs traffic between networks. Old I P v 4 addresses have 32 bits, and I P v 6 addresses have 128. On the web, H T T P replies carry status codes: 200 means success, 404 not found, and 500 a server error.
+
+Relational databases keep data in tables. A primary key identifies a row, and a foreign key points to a row in another table. A left join keeps every row of the first table, matched or not. Normal forms reduce repetition. In third normal form, no fact depends on a column that is not a key.
+
+A transaction should be A C I D: atomic, consistent, isolated and durable. When data is spread over many machines, the C A P theorem applies. If the network splits, a system must give up either consistency or availability.
+# Security and accessibility
+Security begins with the principle of least privilege: give each user and program only the access it needs. In public-key encryption, anyone may encrypt with your public key, but only your private key decrypts. Signatures run the other way. You sign with the private key, and anyone can verify with the public one. Passwords should be salted and hashed, so that precomputed tables are useless.
+
+Many attacks trick a program into treating data as code. In S Q L injection, input becomes a database command, and parameterized queries prevent it. In cross-site scripting, input becomes a script in another person's browser, and escaping prevents it. In a buffer overflow, data runs past its space and overwrites memory.
+
+Accessible software is perceivable, operable, understandable and robust, the four principles of W C A G. Normal text needs contrast of at least 4.5 to 1. Every function must work from the keyboard. The first rule of A R I A is to prefer native H T M L. A real button already announces its name and role to a screen reader and responds to the keyboard. A clickable picture does neither.
+# Software, data and A I
+Software is built by teams. Version control such as Git records each change, and merging joins separate lines of work. Unit tests check small pieces alone, and integration tests check pieces together. In object-oriented design, encapsulation hides inner details, and polymorphism lets many types answer the same call. Licenses set the terms of sharing. The GNU G P L is copyleft: distributed changes must carry the same license. The M I T license is permissive.
+
+Machine learning finds patterns in data. Supervised learning uses labeled examples, unsupervised learning finds groups without labels, and reinforcement learning learns from rewards. A model that memorizes its training data but fails on new data is overfitting. To judge a classifier, precision asks how many of its positives are right, and recall asks how many true cases it found.
+
+Neural networks learn by backpropagation, which uses the chain rule to compute how each weight affects the error. The transformer, introduced in 2017, uses attention to relate every word to the others, and underlies modern language models. These models produce likely text, and not always true text. A confident falsehood is called a hallucination, and only checking can catch it.

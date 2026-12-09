@@ -10,6 +10,7 @@ Every app is written at the level of college courses, from introductory to upper
 Psychology, Creative Writing, Law, Accounting, History, Math and Science, Social Sciences,
 Technology, Home Economics, and Physicians. Each one has:
 
+* a textbook with five chapters, one for each quiz, that remembers your place
 * five quizzes of ten questions, with an explanation after every answer
 * a challenge quiz of ten surprise questions
 * two reading passages, each with four questions
@@ -56,7 +57,7 @@ off when a screen reader is running.
 
 ## Changing the quizzes and building
 
-The quizzes are plain text files in `sona_education_2/subjects`. Check them with
+The quizzes and passages are plain text files in `sona_education_2/subjects` and the textbooks in `sona_education_2/textbooks`. Check them with
 `python3 tests/test_content.py`. The other versions are built with:
 
 ```bash

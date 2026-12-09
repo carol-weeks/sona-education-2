@@ -1,0 +1,30 @@
+# Calculus
+Calculus studies change. The derivative of a function is its rate of change at a point, the slope of the curve there. It is defined by a limit, the value that a quantity approaches. One famous limit is sine of x over x, which approaches 1 as x approaches zero.
+
+A few rules do most of the work. By the power rule, the derivative of x cubed is 3 x squared: bring down the power and reduce it by one. The derivative of sine is cosine, and of cosine is negative sine. By the product rule, the derivative of f times g is f prime times g, plus f times g prime. By the chain rule, multiply by the derivative of the inside: e to the 2 x has derivative 2 times e to the 2 x. Where the derivative is zero, the curve is level. If the second derivative is positive there, the point is a local minimum, and if negative, a local maximum.
+
+Integration adds up tiny pieces, such as the area under a curve. The fundamental theorem of calculus says that it reverses differentiation. An antiderivative of 2 x is x squared, so the integral from 0 to 3 is 9. The integral of 1 over x is the natural log of the absolute value of x. Infinite sums may settle or not: the sum of 1 over n squared converges, while the harmonic series, 1 over n, grows without limit.
+# Linear algebra and statistics
+A matrix is a grid of numbers that transforms vectors. A square matrix can be undone, or inverted, exactly when its determinant is not zero. For two rows, a, b and c, d, the determinant is a times d minus b times c. If a matrix only stretches a certain vector, that vector is an eigenvector and the stretch is its eigenvalue. The rank of a matrix plus its nullity equals the number of columns. Two vectors are orthogonal, or perpendicular, when their dot product is zero.
+
+Probability measures chance. For independent events, multiply: chances of .4 and .5 give .2 for both. Bayes' theorem reverses a conditional probability, finding the chance of a cause given its effect, by using the prior probability.
+
+Statistics reasons from a sample to a population. In a normal distribution, about 68 percent of values lie within one standard deviation of the mean, 95 percent within two, and 99.7 percent within three. The central limit theorem says that means of large samples are nearly normal even when the population is not. The standard error, which measures how much sample means vary, shrinks with the square root of the sample size. To cut it in half, you need four times as much data.
+# Biology
+Cells capture energy in steps. In photosynthesis, light reactions in the thylakoid membranes store energy, and the Calvin cycle in the stroma uses it to build sugar. In respiration, sugar is split in the cytosol, and the Krebs cycle finishes breaking it down in the mitochondrial matrix. Enzymes speed these reactions. A competitive inhibitor blocks the active site, raising the apparent K m, but enough substrate overcomes it, so V max is unchanged.
+
+D N A is copied into messenger R N A by R N A polymerase, and ribosomes translate the message into protein. Genes are switched on and off. In the lac operon of bacteria, a repressor sits on the operator until lactose is present. Bacteria also defend themselves with C R I S P R, in which a guide R N A leads the Cas9 protein to cut matching D N A.
+
+Meiosis makes four distinct haploid cells. Crossing two double heterozygotes with unlinked genes gives a ratio of 9 to 3 to 3 to 1. In a population that is not evolving, Hardy-Weinberg predicts genotype frequencies of p squared, 2 p q and q squared. Evolution happens when selection, mutation, gene flow or genetic drift changes the frequencies. Drift is strongest in small populations.
+# Chemistry
+Chemists count by the mole, about 6.02 times 10 to the 23rd particles. A mole of water weighs about 18 grams. Atoms bond by sharing or transferring electrons. Electronegativity, the pull on shared electrons, is greatest in fluorine. In methane, carbon's orbitals mix into four s p 3 hybrids, which point to the corners of a tetrahedron.
+
+Thermodynamics tells whether a reaction can go. At constant temperature and pressure it is spontaneous when the change in Gibbs free energy, which is delta H minus T delta S, is negative. Kinetics tells how fast. A catalyst lowers the activation energy without changing the equilibrium. A first-order reaction has a constant half-life, equal to 0.693 divided by the rate constant. By Le Chatelier's principle, a disturbed equilibrium shifts to oppose the change. Heating an exothermic reaction pushes it back toward reactants.
+
+Acids donate protons. The p H is the negative logarithm of the hydrogen ion concentration, so 0.001 molar hydrochloric acid has p H 3. In an electrochemical cell, oxidation occurs at the anode and reduction at the cathode. In organic chemistry, an S N 2 reaction attacks carbon from the back, and turns it inside out like an umbrella in the wind.
+# Physics and Earth science
+Newton's laws relate force and motion. A dropped object, ignoring air, falls a distance of half of g times time squared, about 20 meters in 2 seconds. Kinetic energy is half of mass times speed squared, so doubling the speed quadruples the energy. In any collision without outside forces, momentum is conserved. In an inelastic one, kinetic energy is not.
+
+Electric force follows Coulomb's law: doubling the distance cuts the force to one quarter. Resistors in series add, while two equal resistors in parallel give half the value of one. The second law of thermodynamics says that the entropy of an isolated system never decreases. At small scales, quantum rules take over. The photoelectric effect showed that light arrives in packets, and Heisenberg showed that position and momentum cannot both be known exactly.
+
+Earth's outer shell is broken into plates. Where one sinks beneath another, in a subduction zone, the deepest earthquakes occur. Farther out, stars shine by nuclear fusion. A star like the sun ends as a white dwarf. Above about 1.4 solar masses, the Chandrasekhar limit, a white dwarf cannot hold itself up, and the cores of massive stars collapse to neutron stars or black holes.

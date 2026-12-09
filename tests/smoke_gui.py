@@ -78,7 +78,7 @@ def run(application):
     # Leave in the middle of a quiz, start the app afresh, and continue.
     law = win.sections["law"]
     win.open_section("law")
-    law.open_quiz(law.subject.quizzes[0], 0)
+    law.open_quiz(law.subject.quizzes[0], 1)
     for right in (True, False, True):
         answer(law._activity, right)
         law._activity.on_next()
@@ -107,8 +107,24 @@ def run(application):
         assert win.stack.get_visible_child() is section, subject.name
         assert win.get_focus() is section.menu_box.get_children()[1]
         buttons = section.menu_box.get_children()[1:]
-        assert len(buttons) == 9
-        for n in range(6):
+        assert len(buttons) == 10
+        section.menu_box.get_children()[1].clicked()
+        view = section._activity
+        pump()
+        unlabelled(win)
+        for n in range(4):
+            view.on_next()
+        assert view.title_label.is_focus()
+        section.chapter_quiz(view)
+        assert section._activity.title == subject.quizzes[4].title
+        section.back()
+        assert "chapter 5" in section.menu_box.get_children()[1].get_label()
+        section.open_textbook()
+        assert section._activity.index == 4
+        section.back()
+        win.progress.forget_place("%s: %s" % (subject.name, subject.quizzes[4].title))
+        section.show_menu()
+        for n in range(1, 7):
             section.menu_box.get_children()[1 + n].clicked()
             view = section._activity
             while not view.result_label.get_visible():
@@ -122,16 +138,16 @@ def run(application):
             pump()
             assert win.get_focus() is section.menu_box.get_children()[1 + n]
             assert "Best score 100" in win.get_focus().get_label()
-        section.menu_box.get_children()[7].clicked()
+        section.menu_box.get_children()[8].clicked()
         pump()
         section._activity.on_next()
         unlabelled(win)
         section.back()
-        for n in (7, 8):
+        for n in (8, 9):
             section.menu_box.get_children()[1 + n].clicked()
             pump()
             unlabelled(win)
-            section.open_questions(subject.passages[n - 7])
+            section.open_questions(subject.passages[n - 8])
             view = section._activity
             assert view.passage_view.get_mapped()
             unlabelled(win)
